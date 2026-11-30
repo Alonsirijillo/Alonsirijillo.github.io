@@ -1,0 +1,10 @@
+<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><title>relay</title>
+<p id="s">loading…</p>
+<script>
+(async()=>{const s=document.getElementById('s');
+try{const f=new URLSearchParams(location.search).get('f')||'video/sw01-assembly.mp4';
+const r=await fetch('/assets/'+f,{cache:'no-store'});const b=await r.arrayBuffer();
+if(!window.opener){s.textContent='no opener';return}
+window.opener.postMessage({relay:true,name:f.split('/').pop(),type:r.headers.get('content-type')||'video/mp4',buf:b},'*',[b]);
+s.textContent='sent '+b.byteLength;setTimeout(()=>window.close(),1500);}catch(e){s.textContent='err '+e}})();
+</script>
