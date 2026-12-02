@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://alonsirijillo.github.io/sitemap.xml
+Sitemap: https://corso4.me/sitemap.xml
