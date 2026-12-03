@@ -70,3 +70,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 .gallery:not(.wide):not(.dark) a{display:block;aspect-ratio:4/3;background:#fff}
 .gallery:not(.wide):not(.dark) img{height:100%;object-fit:contain}
 .wa-float{position:fixed;right:20px;bottom:20px;z-index:50;width:56px;height:56px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.25);transition:transform .2s}.wa-float:hover{transform:scale(1.08)}html.js .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}html.js .reveal.in{opacity:1;transform:none}@media (prefers-reduced-motion:reduce){html.js .reveal{opacity:1;transform:none;transition:none}}
+
+/* project video */
+.vid{margin-top:48px}
+.vid p{color:var(--muted,#5b6b7a);max-width:640px}
+.vid video{display:block;width:100%;max-width:440px;aspect-ratio:4/5;margin:18px auto 0;border-radius:14px;background:#eef1f4;box-shadow:0 10px 30px rgba(20,35,50,.12)}
