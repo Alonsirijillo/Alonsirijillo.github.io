@@ -5,12 +5,13 @@ img{max-width:100%;display:block}
 a{color:inherit}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
 h1,h2{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.1}
-header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:10;background:#0c1430;border-bottom:0}
+header .logo{color:#fff}
 .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
 .logo{font-family:Fraunces,serif;font-weight:600;font-size:1.2rem;text-decoration:none;display:flex;align-items:center;gap:10px}
 .logo img{height:22px}
-.back{text-decoration:none;font-size:.95rem;color:var(--muted)}
-.back:hover{color:var(--ink)}
+.back{text-decoration:none;font-size:.95rem;color:#b9c3dd}
+.back:hover{color:#fff}
 .intro{padding-top:72px;padding-bottom:40px}
 .tag{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);font-weight:600}
 .intro h1{font-size:clamp(2.4rem,6vw,4.4rem);margin:14px 0 16px;max-width:900px}
