@@ -26,6 +26,7 @@
 .foot2 .cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;padding-top:64px;padding-bottom:48px}
 .foot2 h4{font-family:Inter,system-ui,sans-serif;color:#fff;font-size:1rem;font-weight:600;margin:0 0 18px;letter-spacing:0;text-transform:none}
 .foot2 ul{list-style:none;display:grid;gap:10px;margin:0;padding:0}
+.foot2 li.by{color:#8b97b8;font-size:.88rem;margin:-10px 0 4px}
 .foot2 .bar{border-top:1px solid rgba(255,255,255,.12)}
 .foot2 .bar .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;padding-top:22px;padding-bottom:22px;font-size:.88rem;color:#8b97b8}
 .soc{display:flex;gap:10px}
