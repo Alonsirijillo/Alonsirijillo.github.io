@@ -9,7 +9,7 @@ header{position:sticky;top:0;z-index:10;background:#0c1430;border-bottom:0}
 header .logo{color:#fff}
 .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
 .logo{font-family:Fraunces,serif;font-weight:600;font-size:1.2rem;text-decoration:none;display:flex;align-items:center;gap:10px}
-.logo img{height:22px}
+.logo img{height:24px}
 .back{text-decoration:none;font-size:.95rem;color:#b9c3dd}
 .back:hover{color:#fff}
 .intro{padding-top:72px;padding-bottom:40px}
