@@ -77,3 +77,9 @@ header .logo{color:#fff}
 
 .byline{margin:10px 0 0;font-size:.92rem;color:var(--muted,#6b7280)}
 .byline a{color:inherit;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.nav .langs{margin-left:auto;margin-right:28px;display:flex;gap:12px;font-size:.85rem;letter-spacing:.04em}
+.nav .langs a{color:#fff;opacity:.55;text-decoration:none}
+.nav .langs a.cur{opacity:1;font-weight:600}
+@media (max-width:560px){.nav .langs{margin-right:16px;gap:10px}}
+.back{white-space:nowrap}
+@media (max-width:480px){.nav .back{display:none}.nav .langs{margin-right:0}}

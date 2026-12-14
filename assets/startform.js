@@ -5,7 +5,7 @@
   var SDK = 'https://forminit.com/sdk/v1/forminit.js';
   var lang = (document.documentElement.lang || 'en').slice(0, 2);
   var up = /\/(projects|es|it)\//.test(location.pathname) ? '../' : '';
-  var privacy = (lang === 'en' ? up : '') + 'privacy.html';
+  var privacy = (lang === 'en' ? up : (/\/(es|it)\/projects\//.test(location.pathname) ? '../' : '')) + 'privacy.html';
   var T = {
     en: {
       title: 'Start a project', intro: 'Tell me what you need. I reply within 24 hours with questions or a fixed quote.',
