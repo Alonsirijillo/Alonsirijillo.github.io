@@ -74,3 +74,6 @@ header .logo{color:#fff}
 .vid{margin-top:48px}
 .vid p{color:var(--muted,#5b6b7a);max-width:640px}
 .vid video{display:block;width:100%;max-width:440px;aspect-ratio:4/5;margin:18px auto 0;border-radius:14px;background:#eef1f4;box-shadow:0 10px 30px rgba(20,35,50,.12)}
+
+.byline{margin:10px 0 0;font-size:.92rem;color:var(--muted,#6b7280)}
+.byline a{color:inherit;font-weight:600;text-decoration:underline;text-underline-offset:3px}
