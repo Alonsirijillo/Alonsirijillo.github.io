@@ -147,7 +147,7 @@
   .step p{color:var(--muted);font-size:.95rem}
 
   /* About */
-  .about{display:grid;grid-template-columns:2fr 3fr;gap:56px;align-items:start}
+  .about{display:grid;grid-template-columns:1fr;gap:56px;align-items:start}
   .about .photo{aspect-ratio:4/5;border-radius:16px}
   .facts{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:32px}
   .facts h4{font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);margin-bottom:6px}
@@ -325,6 +325,7 @@ section:not(.contact) .btn.ghost::after{content:" →"}
         <button class="on" data-f="all">Todos</button><button data-f="cad">CAD</button><button data-f="sim">Simulación</button><button data-f="data">Datos</button>
       </div>
       <div class="projects">
+        <a class="project" data-cat="cad" href="../projects/retractable-leash.html"><div class="media"><img src="../assets/proyectos/retractable-leash/assembly.png" alt="Retractable leash V3 CAD assembly" loading="lazy" style="object-fit:contain;background:#121419;padding:12px"></div><span class="tag">CAD &middot; Mechanism design</span><h3>Retractable Leash Mechanism</h3><p>Hook pivot redesign, checked at sampled angles in Fusion.</p></a>
         <a class="project" data-cat="cad sim" href="../projects/ge-bracket.html"><div class="media"><img src="../assets/proyectos/ge-bracket.webp" alt="GE Jet Engine Bracket" loading="lazy"></div><span class="tag">CAD · Generative design</span><h3>GE Jet Engine Bracket</h3><p>Rediseño generativo en Ti-6Al-4V: 81% más ligero, verificado en CalculiX.</p></a>
         <a class="project" data-cat="cad" href="../projects/steering-wheel.html"><div class="media"><img src="../assets/proyectos/steering-wheel.webp" alt="Formula Steering Wheel" loading="lazy"></div><span class="tag">CAD · Impresión 3D</span><h3>Formula Steering Wheel</h3><p>SW-01: 11 botones, 19 piezas STL en 9 placas de impresión FDM.</p></a>
         <a class="project" data-cat="cad sim" href="../projects/bracket-fea.html"><div class="media"><img src="../assets/proyectos/bracket-fea.webp?v=2" alt="Motor Bracket Lightweighting" loading="lazy"></div><span class="tag">CAD · FEA</span><h3>Motor Bracket Lightweighting</h3><p>Rediseño guiado por FEA: 25 % menos masa, 2,2× más rígido, factor de seguridad 2,55.</p></a>
@@ -359,7 +360,7 @@ section:not(.contact) .btn.ghost::after{content:" →"}
       <h2>Proceso</h2>
       <div class="steps">
         <div class="step"><h3>Brief</h3><p>Una llamada de 20 min o un mensaje para definir alcance, archivos y fecha límite. El mismo día.</p></div>
-        <div class="step"><h3>Propuesta</h3><p>Precio fijo o por hora, con hitos claros. En menos de 24 h.</p></div>
+        <div class="step"><h3>Propuesta</h3><p>Precio fijo, con hitos claros. En menos de 24 h.</p></div>
         <div class="step"><h3>Entregas por etapas</h3><p>El trabajo se entrega por etapas para que revises pronto y seguido.</p></div>
         <div class="step"><h3>Revisión final</h3><p>Revisiones incluidas y archivos finales en tus formatos.</p></div>
       </div>
@@ -369,8 +370,7 @@ section:not(.contact) .btn.ghost::after{content:" →"}
   <!-- 5. ABOUT -->
   <section id="about">
     <div class="wrap about">
-      <div class="photo placeholder">Foto</div>
-      <div>
+            <div>
         <p class="eyebrow">Quién está detrás</p>
         <h2>Alonso Cortés — fundador e ingeniero principal.</h2>
         <p class="lead">Ingeniero automotriz y estudiante de maestría en el Politecnico di Milano. He modelado piezas en CATIA para documentación de Volkswagen de México en Cortina Design Engineering, y ahora ayudo a startups y equipos pequeños con trabajos de CAD y datos mientras estudio en Milán.</p>
