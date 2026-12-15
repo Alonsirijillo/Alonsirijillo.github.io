@@ -151,9 +151,9 @@
   });
 })();
 
-/* Optional page analytics; the loader never sends data. */
+/* Aggregate campaign measurement, only for known public UTM labels. */
 (() => {
   const loader = document.createElement("script");
-  loader.src = "/assets/analytics-consent.js";
+  loader.src = "/assets/campaign-totals.js";
   document.head.appendChild(loader);
 })();
