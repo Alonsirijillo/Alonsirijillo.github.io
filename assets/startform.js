@@ -150,3 +150,10 @@
       .then(function () { sending = false; btn.disabled = false; btn.textContent = t.send; });
   });
 })();
+
+/* Optional page analytics; the loader never sends data. */
+(() => {
+  const loader = document.createElement("script");
+  loader.src = "/assets/analytics-consent.js";
+  document.head.appendChild(loader);
+})();
