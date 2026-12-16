@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PCB Enclosure with Snap-Fits — Corso4</title>
-<meta name="description" content="Tapa sin tornillos con 4 broches en voladizo alrededor de una PCB.">
+<meta name="description" content="Carcasa de PETG para una PCB de 80 × 50 mm con tapa a presión sin tornillos, dimensionada por cálculo y documentada en un plano A3.">
 <meta property="og:title" content="PCB Enclosure with Snap-Fits — Corso4">
-<meta property="og:description" content="Tapa sin tornillos con 4 broches en voladizo alrededor de una PCB.">
+<meta property="og:description" content="Carcasa de PETG para una PCB de 80 × 50 mm con tapa a presión sin tornillos, dimensionada por cálculo y documentada en un plano A3.">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="es_MX">
 <meta property="og:url" content="https://corso4.me/es/projects/snapfit.html">
@@ -36,21 +36,27 @@
   <section class="intro wrap">
     <span class="tag">CAD · Impresión 3D</span>
     <h1>PCB Enclosure with Snap-Fits</h1>
-    <p class="lead">Tapa sin tornillos con 4 broches en voladizo alrededor de una PCB.</p>
+    <p class="lead">Una carcasa de PETG para una PCB de 80 × 50 mm. Cuatro ganchos en voladizo, dimensionados por cálculo, sujetan la tapa sin tornillos, y el plano A3 documenta la base, la tapa y el gancho.</p>
     <p class="byline">Un proyecto de <a href="https://www.linkedin.com/in/alonso-cortes-eng" target="_blank" rel="noopener">Alonso Cortés</a>, fundador de Corso4</p>
+    <a class="dl" style="max-width:560px;margin-top:28px" href="../../assets/docs/snapfit.pdf" target="_blank" rel="noopener"><span>↓</span><b>Descargar plano de fabricación</b><em>PDF · 1 página · 181 KB</em></a>
   </section>
-  <div class="wrap"><figure class="hero-img"><img src="../../assets/proyectos/snapfit/1.webp" alt="PCB Enclosure with Snap-Fits"></figure></div>
-  <div class="wrap"><div class="stats"><div><strong>4</strong><span>ganchos de broche</span></div><div><strong>1.74</strong><span>factor de seguridad a deformación</span></div><div><strong>0 mm³</strong><span>interferencia</span></div></div></div>
+  <div class="wrap"><figure class="hero-img"><img src="../../assets/proyectos/snapfit/render.webp" alt="Render en Fusion de la carcasa PCB: tapa a presión separada de la base"></figure></div>
+  <div class="wrap"><div class="stats"><div><strong>1.74</strong><span>factor de seguridad a deformación</span></div><div><strong>≈4 N</strong><span>fuerza de cierre por gancho</span></div><div><strong>0</strong><span>soportes para imprimir</span></div></div></div>
   <section class="wrap body">
     <aside class="facts">
-      <div><h4>Categoría</h4><p>Ingeniería</p></div>
-      <div><h4>Herramientas</h4><p>FreeCAD · PETG</p></div>
+      <div><h4>Categoría</h4><p>Diseño mecánico de producto</p></div>
+      <div><h4>Herramientas</h4><p>FreeCAD, FreeCAD TechDraw (plano) · PETG</p></div>
       <div><h4>Entregables</h4><ul><li>STEP (base, tapa, ensamble)</li><li>STL / 3MF listos para imprimir</li><li>Archivo FreeCAD</li><li>Plano A3 con corte y detalle del gancho</li></ul></div>
     </aside>
     <div class="text">
-      <h2>El encargo</h2><p>Una carcasa impresa en 3D en PETG para una PCB de 80 × 50 mm, con una tapa que cierra sin tornillos.</p>
-      <h2>Qué hice</h2><ul class="did"><li>Dimensioné por cálculo 4 ganchos en voladizo: deformación de 1.44 % (el PETG admite 2.5 %) y unos 4 N de fuerza de cierre por gancho.</li><li>Agregué separadores, un recorte para USB-C, un agujero para el LED y ranuras de ventilación.</li><li>Verifiqué cero interferencias entre tapa, base y PCB; ambas piezas se imprimen sin soportes.</li></ul>
-      <a class="dl" href="../../assets/docs/snapfit.pdf" target="_blank" rel="noopener"><span>↓</span><b>Descargar plano de fabricación</b><em>PDF · 1 página · 181 KB</em></a>
+      <h2>El diseño</h2>
+      <p>Una base y una tapa impresas en PETG alrededor de una PCB de 80 × 50 mm. La base tiene separadores para la placa, un recorte para USB-C, un orificio para el LED y ranuras de ventilación. Cuatro ganchos en voladizo de la tapa encajan en ventanas de la base.</p>
+      <h2>Las comprobaciones</h2>
+      <p>Dimensioné cada gancho por cálculo: deformación de 1.44 % frente al 2.5 % que admite el PETG (factor de seguridad 1.74), y unos 4.4 N para cerrar, 18 N para toda la tapa. En CAD, la tapa, la base y la PCB no tienen interferencias, y las dos piezas se imprimen sin soportes.</p>
+      <h2>El plano</h2>
+      <p>Una hoja A3 hecha en FreeCAD con la base, la tapa, el corte A-A por los ganchos y el detalle B del broche.</p>
+      <h2>Lo que falta probar</h2>
+      <p>Son cálculos y revisiones en CAD. La carcasa todavía no se ha impreso, así que la fuerza de los ganchos y el ajuste se deben confirmar en una primera impresión.</p>
     </div>
   </section>
   <section class="wrap shots"><h2>Dentro del proyecto</h2><div class="gallery"><figure><a href="../../assets/proyectos/snapfit/2.webp" target="_blank" rel="noopener"><img src="../../assets/proyectos/snapfit/2.webp" alt="PCB Enclosure with Snap-Fits — imagen 2" loading="lazy"></a></figure><figure><a href="../../assets/proyectos/snapfit/3.webp" target="_blank" rel="noopener"><img src="../../assets/proyectos/snapfit/3.webp" alt="PCB Enclosure with Snap-Fits — imagen 3" loading="lazy"></a></figure><figure><a href="../../assets/proyectos/snapfit/4.webp" target="_blank" rel="noopener"><img src="../../assets/proyectos/snapfit/4.webp" alt="PCB Enclosure with Snap-Fits — imagen 4" loading="lazy"></a></figure><figure><a href="../../assets/proyectos/snapfit/5.webp" target="_blank" rel="noopener"><img src="../../assets/proyectos/snapfit/5.webp" alt="PCB Enclosure with Snap-Fits — imagen 5" loading="lazy"></a></figure></div></section>

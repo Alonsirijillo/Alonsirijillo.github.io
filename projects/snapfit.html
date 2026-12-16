@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PCB Enclosure with Snap-Fits — Corso4</title>
-<meta name="description" content="Screwless lid with 4 cantilever snap-fits around a PCB.">
+<meta name="description" content="A PETG enclosure for an 80 × 50 mm PCB with a screwless snap-fit lid, sized by calculation and documented in an A3 drawing.">
 <meta property="og:title" content="PCB Enclosure with Snap-Fits — Corso4">
-<meta property="og:description" content="Screwless lid with 4 cantilever snap-fits around a PCB.">
+<meta property="og:description" content="A PETG enclosure for an 80 × 50 mm PCB with a screwless snap-fit lid, sized by calculation and documented in an A3 drawing.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://corso4.me/projects/snapfit.html">
 <meta property="og:image" content="https://corso4.me/assets/og/snapfit.jpg">
@@ -35,21 +35,27 @@
   <section class="intro wrap">
     <span class="tag">CAD · 3D printing</span>
     <h1>PCB Enclosure with Snap-Fits</h1>
-    <p class="lead">Screwless lid with 4 cantilever snap-fits around a PCB.</p>
+    <p class="lead">A PETG enclosure for an 80 × 50 mm PCB. Four cantilever hooks, sized by calculation, hold the lid without screws, and the A3 drawing documents the base, the lid and the hook.</p>
     <p class="byline">A project by <a href="https://www.linkedin.com/in/alonso-cortes-eng" target="_blank" rel="noopener">Alonso Cortés</a>, founder of Corso4</p>
+    <a class="dl" style="max-width:560px;margin-top:28px" href="../assets/docs/snapfit.pdf" target="_blank" rel="noopener"><span>↓</span><b>Download manufacturing drawing</b><em>PDF · 1 page · 181 KB</em></a>
   </section>
-  <div class="wrap"><figure class="hero-img"><img src="../assets/proyectos/snapfit/1.webp" alt="PCB Enclosure with Snap-Fits"></figure></div>
-  <div class="wrap"><div class="stats"><div><strong>4</strong><span>snap-fit hooks</span></div><div><strong>1.74</strong><span>strain safety factor</span></div><div><strong>0 mm³</strong><span>interference</span></div></div></div>
+  <div class="wrap"><figure class="hero-img"><img src="../assets/proyectos/snapfit/render.webp" alt="Fusion render of the PCB enclosure: snap-fit lid lifted above the base"></figure></div>
+  <div class="wrap"><div class="stats"><div><strong>1.74</strong><span>strain safety factor</span></div><div><strong>≈4 N</strong><span>push-on force per hook</span></div><div><strong>0</strong><span>supports to print</span></div></div></div>
   <section class="wrap body">
     <aside class="facts">
-      <div><h4>Category</h4><p>Engineering</p></div>
-      <div><h4>Tools</h4><p>FreeCAD · PETG</p></div>
+      <div><h4>Category</h4><p>Mechanical product design</p></div>
+      <div><h4>Tools</h4><p>FreeCAD, FreeCAD TechDraw (drawing) · PETG</p></div>
       <div><h4>Deliverables</h4><ul><li>STEP (base, lid, assembly)</li><li>Print-ready STL / 3MF</li><li>FreeCAD file</li><li>A3 drawing with section and hook detail</li></ul></div>
     </aside>
     <div class="text">
-      <h2>The brief</h2><p>A 3D-printed PETG enclosure for an 80 × 50 mm PCB with a lid that closes without screws.</p>
-      <h2>What I did</h2><ul class="did"><li>Sized 4 cantilever hooks by calculation: 1.44 % strain (PETG allows 2.5 %), about 4 N push-on force per hook.</li><li>Added standoffs, a USB-C cut-out, an LED light hole and vent slots.</li><li>Checked zero interference between lid, base and PCB; both parts print without supports.</li></ul>
-      <a class="dl" href="../assets/docs/snapfit.pdf" target="_blank" rel="noopener"><span>↓</span><b>Download manufacturing drawing</b><em>PDF · 1 page · 181 KB</em></a>
+      <h2>The design</h2>
+      <p>A base and a lid printed in PETG around an 80 × 50 mm PCB. The base has standoffs for the board, a USB-C cut-out, an LED light hole and vent slots. Four cantilever hooks on the lid click into windows in the base.</p>
+      <h2>The checks</h2>
+      <p>Each hook was sized by calculation: 1.44 % strain against the 2.5 % that PETG allows (safety factor 1.74), and about 4.4 N to push on, 18 N for the whole lid. In CAD, the lid, base and PCB show zero interference, and both parts print without supports.</p>
+      <h2>The drawing</h2>
+      <p>One A3 sheet made in FreeCAD with the base, the lid, section A-A through the hooks and detail B of the snap.</p>
+      <h2>What still needs testing</h2>
+      <p>These are calculations and CAD checks. The enclosure has not been printed yet, so the hook force and the fit should be confirmed on a first print.</p>
     </div>
   </section>
   <section class="wrap shots"><h2>Inside the project</h2><div class="gallery"><figure><a href="../assets/proyectos/snapfit/2.webp" target="_blank" rel="noopener"><img src="../assets/proyectos/snapfit/2.webp" alt="PCB Enclosure with Snap-Fits — image 2" loading="lazy"></a></figure><figure><a href="../assets/proyectos/snapfit/3.webp" target="_blank" rel="noopener"><img src="../assets/proyectos/snapfit/3.webp" alt="PCB Enclosure with Snap-Fits — image 3" loading="lazy"></a></figure><figure><a href="../assets/proyectos/snapfit/4.webp" target="_blank" rel="noopener"><img src="../assets/proyectos/snapfit/4.webp" alt="PCB Enclosure with Snap-Fits — image 4" loading="lazy"></a></figure><figure><a href="../assets/proyectos/snapfit/5.webp" target="_blank" rel="noopener"><img src="../assets/proyectos/snapfit/5.webp" alt="PCB Enclosure with Snap-Fits — image 5" loading="lazy"></a></figure></div></section>
