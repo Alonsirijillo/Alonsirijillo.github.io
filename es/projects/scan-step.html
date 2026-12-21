@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Scan to Parametric STEP — Corso4</title>
-<meta name="description" content="Un escaneo con ruido de 28.6 mil puntos, reconstruido como un sólido STEP paramétrico y limpio.">
+<meta name="description" content="Un escaneo 3D con ruido, desalineado y con zonas faltantes de una tapa de bomba, reconstruido como STEP paramétrico editable y comparado con los 28,579 puntos del escaneo.">
 <meta property="og:title" content="Scan to Parametric STEP — Corso4">
-<meta property="og:description" content="Un escaneo con ruido de 28.6 mil puntos, reconstruido como un sólido STEP paramétrico y limpio.">
+<meta property="og:description" content="Un escaneo 3D con ruido, desalineado y con zonas faltantes de una tapa de bomba, reconstruido como STEP paramétrico editable y comparado con los 28,579 puntos del escaneo.">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="es_MX">
 <meta property="og:url" content="https://corso4.me/es/projects/scan-step.html">
-<meta property="og:image" content="https://corso4.me/assets/og/scan-step.jpg">
+<meta property="og:image" content="https://corso4.me/assets/proyectos/scan-step/render.webp">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" hreflang="en" href="https://corso4.me/projects/scan-step.html">
 <link rel="alternate" hreflang="es" href="https://corso4.me/es/projects/scan-step.html">
@@ -36,21 +36,27 @@
   <section class="intro wrap">
     <span class="tag">CAD · Ingeniería inversa</span>
     <h1>Scan to Parametric STEP</h1>
-    <p class="lead">Un escaneo con ruido de 28.6 mil puntos, reconstruido como un sólido STEP paramétrico y limpio.</p>
+    <p class="lead">Un escaneo 3D con ruido, desalineado y con zonas faltantes de una tapa de bomba, reconstruido como STEP paramétrico editable y comparado con los 28,579 puntos del escaneo.</p>
     <p class="byline">Un proyecto de <a href="https://www.linkedin.com/in/alonso-cortes-eng" target="_blank" rel="noopener">Alonso Cortés</a>, fundador de Corso4</p>
+    <a class="dl" style="max-width:560px;margin-top:28px" href="../../assets/docs/scan-step.pdf" target="_blank" rel="noopener"><span>↓</span><b>Descargar plano de fabricación</b><em>PDF · 1 página · 188 KB</em></a>
   </section>
-  <div class="wrap"><figure class="hero-img"><img src="../../assets/proyectos/scan-step/1.webp" alt="Scan to Parametric STEP"></figure></div>
+  <div class="wrap"><figure class="hero-img"><img src="../../assets/proyectos/scan-step/render.webp" alt="Render en Fusion de la tapa de bomba reconstruida como pieza de aluminio mecanizada"></figure></div>
   <div class="wrap"><div class="stats"><div><strong>28,579</strong><span>puntos de escaneo revisados</span></div><div><strong>0.02 mm</strong><span>desviación media</span></div><div><strong>&lt; 0.07 mm</strong><span>en el 95 % de los puntos</span></div></div></div>
   <section class="wrap body">
     <aside class="facts">
-      <div><h4>Categoría</h4><p>Ingeniería</p></div>
-      <div><h4>Herramientas</h4><p>FreeCAD · Ingeniería inversa</p></div>
+      <div><h4>Categoría</h4><p>Ingeniería inversa</p></div>
+      <div><h4>Herramientas</h4><p>FreeCAD · Python · Fusion (render)</p></div>
       <div><h4>Entregables</h4><ul><li>STEP</li><li>Archivo FreeCAD</li><li>Plano A3 con corte</li><li>Informe de ajuste</li></ul></div>
     </aside>
     <div class="text">
-      <h2>El encargo</h2><p>Un escaneo 3D con ruido, desalineado y con zonas faltantes de una tapa de bomba tenía que convertirse en un modelo CAD editable.</p>
-      <h2>Qué hice</h2><ul class="did"><li>Alineé el escaneo y ajusté cada geometría: planos, cilindros, patrón de agujeros y nervios.</li><li>Redondeé los valores ajustados a la intención de diseño (109.99 → Ø110).</li><li>Reconstruí un modelo paramétrico controlado por hoja de cálculo.</li><li>Lo comparé contra cada punto del escaneo.</li></ul>
-      <a class="dl" href="../../assets/docs/scan-step.pdf" target="_blank" rel="noopener"><span>↓</span><b>Descargar plano de fabricación</b><em>PDF · 1 página · 188 KB</em></a>
+      <h2>El escaneo</h2>
+      <p>El punto de partida fue un escaneo de puntos con ruido, desalineado y con zonas faltantes, no un modelo CAD utilizable.</p>
+      <h2>La reconstrucción</h2>
+      <p>Alineé el escaneo, ajusté cada geometría (planos, cilindros, patrón de agujeros y nervios) y redondeé los valores ajustados a la intención de diseño, por ejemplo 109.99 → Ø110. El resultado es un modelo paramétrico controlado por hoja de cálculo.</p>
+      <h2>La comprobación</h2>
+      <p>El modelo se comparó con cada punto del escaneo: desviación media de 0.02 mm y menos de 0.07 mm en el 95 % de los puntos. Un plano de fabricación con corte completa el paquete.</p>
+      <h2>Lo que falta probar</h2>
+      <p>El ajuste está comparado con el escaneo, así que su precisión depende del escáner. Los ajustes críticos se deben medir en la pieza real antes de mecanizar.</p>
     </div>
   </section>
   <section class="wrap shots"><h2>Dentro del proyecto</h2><div class="gallery"><figure><a href="../../assets/proyectos/scan-step/2.webp" target="_blank" rel="noopener"><img src="../../assets/proyectos/scan-step/2.webp" alt="Scan to Parametric STEP — imagen 2" loading="lazy"></a></figure><figure><a href="../../assets/proyectos/scan-step/3.webp" target="_blank" rel="noopener"><img src="../../assets/proyectos/scan-step/3.webp" alt="Scan to Parametric STEP — imagen 3" loading="lazy"></a></figure><figure><a href="../../assets/proyectos/scan-step/4.webp" target="_blank" rel="noopener"><img src="../../assets/proyectos/scan-step/4.webp" alt="Scan to Parametric STEP — imagen 4" loading="lazy"></a></figure><figure><a href="../../assets/proyectos/scan-step/5.webp" target="_blank" rel="noopener"><img src="../../assets/proyectos/scan-step/5.webp" alt="Scan to Parametric STEP — imagen 5" loading="lazy"></a></figure></div></section>

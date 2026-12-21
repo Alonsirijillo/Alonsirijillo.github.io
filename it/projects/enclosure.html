@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Printable Enclosure — Corso4</title>
-<meta name="description" content="Controllo degli STL e accoppiamento per un involucro FDM in due parti.">
+<meta name="description" content="Un involucro FDM in due parti, con base, coperchio e quattro perni di allineamento, preparato perché entrambe le parti si stampino pulite e chiudano con giochi definiti.">
 <meta property="og:title" content="Printable Enclosure — Corso4">
-<meta property="og:description" content="Controllo degli STL e accoppiamento per un involucro FDM in due parti.">
+<meta property="og:description" content="Un involucro FDM in due parti, con base, coperchio e quattro perni di allineamento, preparato perché entrambe le parti si stampino pulite e chiudano con giochi definiti.">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="it_IT">
 <meta property="og:url" content="https://corso4.me/it/projects/enclosure.html">
-<meta property="og:image" content="https://corso4.me/assets/og/enclosure.jpg">
+<meta property="og:image" content="https://corso4.me/assets/proyectos/enclosure/render.webp">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" hreflang="en" href="https://corso4.me/projects/enclosure.html">
 <link rel="alternate" hreflang="es" href="https://corso4.me/es/projects/enclosure.html">
@@ -36,21 +36,27 @@
   <section class="intro wrap">
     <span class="tag">CAD · Stampa 3D</span>
     <h1>Printable Enclosure</h1>
-    <p class="lead">Controllo degli STL e accoppiamento per un involucro FDM in due parti.</p>
+    <p class="lead">Un involucro FDM in due parti, con base, coperchio e quattro perni di allineamento, preparato perché entrambe le parti si stampino pulite e chiudano con giochi definiti.</p>
     <p class="byline">Un progetto di <a href="https://www.linkedin.com/in/alonso-cortes-eng" target="_blank" rel="noopener">Alonso Cortés</a>, fondatore di Corso4</p>
+    <a class="dl" style="max-width:560px;margin-top:28px" href="../../assets/docs/enclosure.pdf" target="_blank" rel="noopener"><span>↓</span><b>Scarica il caso studio</b><em>PDF · 2 pagine · 333 KB</em></a>
   </section>
-  <div class="wrap"><figure class="hero-img"><img src="../../assets/proyectos/enclosure/1.webp" alt="Printable Enclosure"></figure></div>
+  <div class="wrap"><figure class="hero-img"><img src="../../assets/proyectos/enclosure/render.webp" alt="Render in Fusion dell'involucro stampabile in due parti con il coperchio sollevato sopra la base"></figure></div>
   <div class="wrap"><div class="stats"><div><strong>0.25 mm</strong><span>gioco radiale</span></div><div><strong>0.30 mm</strong><span>gioco assiale</span></div><div><strong>0</strong><span>spigoli non-manifold</span></div></div></div>
   <section class="wrap body">
     <aside class="facts">
-      <div><h4>Categoria</h4><p>Ingegneria</p></div>
-      <div><h4>Strumenti</h4><p>FreeCAD · Controllo mesh</p></div>
+      <div><h4>Categoria</h4><p>Progettazione meccanica di prodotto</p></div>
+      <div><h4>Strumenti</h4><p>FreeCAD · Controllo mesh · Fusion (render)</p></div>
       <div><h4>Consegne</h4><ul><li>Esportazioni STEP e STL</li><li>File nativo FreeCAD</li><li>Caso studio (PDF)</li></ul></div>
     </aside>
     <div class="text">
-      <h2>La richiesta</h2><p>Un esempio indipendente di involucro con base e coperchio separati, preparato perché entrambe le parti si stampino pulite e chiudano bene.</p>
-      <h2>Cosa ho fatto</h2><ul class="did"><li>Ho modellato base e coperchio con quattro perni di allineamento.</li><li>Ho esportato STEP e STL posizionati a Z = 0 e controllato le mesh: nessun bordo aperto, spigolo non-manifold o conflitto di orientamento.</li><li>Ho impostato giochi nominali di 0,25 mm radiali e 0,30 mm assiali, senza interferenze nel CAD.</li><li>Ho mostrato come una mesh rotta e aperta viene rigenerata dal solido CAD conservato.</li></ul>
-      <p class="note">Solo controlli digitali della geometria; non si dichiarano stampa fisica né accoppiamento misurato.</p><a class="dl" href="../../assets/docs/enclosure.pdf" target="_blank" rel="noopener"><span>↓</span><b>Scarica il caso studio</b><em>PDF · 2 pagine · 333 KB</em></a>
+      <h2>Il progetto</h2>
+      <p>Una base e un coperchio che si allineano su quattro perni. I giochi nominali sono 0,25 mm radiali e 0,30 mm assiali, senza interferenze nel CAD.</p>
+      <h2>Le verifiche</h2>
+      <p>STEP e STL esportati a Z = 0. Le mesh non hanno bordi aperti, spigoli non-manifold né conflitti di orientamento, e una mesh rotta si può rigenerare dal solido CAD conservato.</p>
+      <h2>Cosa si consegna</h2>
+      <p>STEP e STL di ogni parte, il file nativo FreeCAD e un caso studio di due pagine.</p>
+      <h2>Cosa resta da testare</h2>
+      <p>Sono verifiche digitali della geometria. Le parti non sono ancora state stampate, quindi l'accoppiamento va confermato su una prima stampa.</p>
     </div>
   </section>
   <section class="wrap shots"><h2>Dentro il progetto</h2><div class="gallery"><figure><a href="../../assets/proyectos/enclosure/2.webp" target="_blank" rel="noopener"><img src="../../assets/proyectos/enclosure/2.webp" alt="Printable Enclosure — immagine 2" loading="lazy"></a></figure></div></section>

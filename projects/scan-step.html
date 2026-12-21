@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Scan to Parametric STEP — Corso4</title>
-<meta name="description" content="Noisy 28.6k-point scan rebuilt as a clean parametric STEP solid.">
+<meta name="description" content="A noisy, misaligned 3D scan of a pump cover with missing areas, rebuilt as an editable parametric STEP and checked against all 28,579 scan points.">
 <meta property="og:title" content="Scan to Parametric STEP — Corso4">
-<meta property="og:description" content="Noisy 28.6k-point scan rebuilt as a clean parametric STEP solid.">
+<meta property="og:description" content="A noisy, misaligned 3D scan of a pump cover with missing areas, rebuilt as an editable parametric STEP and checked against all 28,579 scan points.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://corso4.me/projects/scan-step.html">
-<meta property="og:image" content="https://corso4.me/assets/og/scan-step.jpg">
+<meta property="og:image" content="https://corso4.me/assets/proyectos/scan-step/render.webp">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" hreflang="en" href="https://corso4.me/projects/scan-step.html">
 <link rel="alternate" hreflang="es" href="https://corso4.me/es/projects/scan-step.html">
@@ -35,21 +35,27 @@
   <section class="intro wrap">
     <span class="tag">CAD · Reverse engineering</span>
     <h1>Scan to Parametric STEP</h1>
-    <p class="lead">Noisy 28.6k-point scan rebuilt as a clean parametric STEP solid.</p>
+    <p class="lead">A noisy, misaligned 3D scan of a pump cover with missing areas, rebuilt as an editable parametric STEP and checked against all 28,579 scan points.</p>
     <p class="byline">A project by <a href="https://www.linkedin.com/in/alonso-cortes-eng" target="_blank" rel="noopener">Alonso Cortés</a>, founder of Corso4</p>
+    <a class="dl" style="max-width:560px;margin-top:28px" href="../assets/docs/scan-step.pdf" target="_blank" rel="noopener"><span>↓</span><b>Download manufacturing drawing</b><em>PDF · 1 page · 188 KB</em></a>
   </section>
-  <div class="wrap"><figure class="hero-img"><img src="../assets/proyectos/scan-step/1.webp" alt="Scan to Parametric STEP"></figure></div>
+  <div class="wrap"><figure class="hero-img"><img src="../assets/proyectos/scan-step/render.webp" alt="Fusion render of the rebuilt pump cover as a machined aluminium part"></figure></div>
   <div class="wrap"><div class="stats"><div><strong>28,579</strong><span>scan points checked</span></div><div><strong>0.02 mm</strong><span>mean deviation</span></div><div><strong>&lt; 0.07 mm</strong><span>for 95 % of points</span></div></div></div>
   <section class="wrap body">
     <aside class="facts">
-      <div><h4>Category</h4><p>Engineering</p></div>
-      <div><h4>Tools</h4><p>FreeCAD · Reverse engineering</p></div>
+      <div><h4>Category</h4><p>Reverse engineering</p></div>
+      <div><h4>Tools</h4><p>FreeCAD · Python · Fusion (render)</p></div>
       <div><h4>Deliverables</h4><ul><li>STEP</li><li>FreeCAD file</li><li>A3 drawing with section</li><li>Fit report</li></ul></div>
     </aside>
     <div class="text">
-      <h2>The brief</h2><p>A noisy, misaligned 3D scan of a pump cover with missing areas had to become an editable CAD model.</p>
-      <h2>What I did</h2><ul class="did"><li>Aligned the scan and fitted every feature: planes, cylinders, hole pattern and ribs.</li><li>Rounded fitted values to design intent (109.99 → Ø110).</li><li>Rebuilt a spreadsheet-driven parametric model.</li><li>Checked it against every scan point.</li></ul>
-      <a class="dl" href="../assets/docs/scan-step.pdf" target="_blank" rel="noopener"><span>↓</span><b>Download manufacturing drawing</b><em>PDF · 1 page · 188 KB</em></a>
+      <h2>The scan</h2>
+      <p>The starting point was a noisy, misaligned point scan with missing areas, not a usable CAD model.</p>
+      <h2>The rebuild</h2>
+      <p>I aligned the scan, fitted every feature (planes, cylinders, hole pattern and ribs) and rounded the fitted values to design intent, for example 109.99 → Ø110. The result is a spreadsheet-driven parametric model.</p>
+      <h2>The check</h2>
+      <p>The model was compared with every scan point: 0.02 mm mean deviation and under 0.07 mm for 95 % of points. A manufacturing drawing with a section completes the package.</p>
+      <h2>What still needs testing</h2>
+      <p>The fit is checked against the scan, so its accuracy depends on the scanner. Critical fits should be measured on the real part before machining.</p>
     </div>
   </section>
   <section class="wrap shots"><h2>Inside the project</h2><div class="gallery"><figure><a href="../assets/proyectos/scan-step/2.webp" target="_blank" rel="noopener"><img src="../assets/proyectos/scan-step/2.webp" alt="Scan to Parametric STEP — image 2" loading="lazy"></a></figure><figure><a href="../assets/proyectos/scan-step/3.webp" target="_blank" rel="noopener"><img src="../assets/proyectos/scan-step/3.webp" alt="Scan to Parametric STEP — image 3" loading="lazy"></a></figure><figure><a href="../assets/proyectos/scan-step/4.webp" target="_blank" rel="noopener"><img src="../assets/proyectos/scan-step/4.webp" alt="Scan to Parametric STEP — image 4" loading="lazy"></a></figure><figure><a href="../assets/proyectos/scan-step/5.webp" target="_blank" rel="noopener"><img src="../assets/proyectos/scan-step/5.webp" alt="Scan to Parametric STEP — image 5" loading="lazy"></a></figure></div></section>

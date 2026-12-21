@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Scan to Parametric STEP — Corso4</title>
-<meta name="description" content="Una scansione rumorosa da 28,6k punti ricostruita come solido STEP parametrico e pulito.">
+<meta name="description" content="Una scansione 3D rumorosa, disallineata e con zone mancanti di un coperchio pompa, ricostruita come STEP parametrico modificabile e confrontata con tutti i 28.579 punti.">
 <meta property="og:title" content="Scan to Parametric STEP — Corso4">
-<meta property="og:description" content="Una scansione rumorosa da 28,6k punti ricostruita come solido STEP parametrico e pulito.">
+<meta property="og:description" content="Una scansione 3D rumorosa, disallineata e con zone mancanti di un coperchio pompa, ricostruita come STEP parametrico modificabile e confrontata con tutti i 28.579 punti.">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="it_IT">
 <meta property="og:url" content="https://corso4.me/it/projects/scan-step.html">
-<meta property="og:image" content="https://corso4.me/assets/og/scan-step.jpg">
+<meta property="og:image" content="https://corso4.me/assets/proyectos/scan-step/render.webp">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" hreflang="en" href="https://corso4.me/projects/scan-step.html">
 <link rel="alternate" hreflang="es" href="https://corso4.me/es/projects/scan-step.html">
@@ -36,21 +36,27 @@
   <section class="intro wrap">
     <span class="tag">CAD · Reverse engineering</span>
     <h1>Scan to Parametric STEP</h1>
-    <p class="lead">Una scansione rumorosa da 28,6k punti ricostruita come solido STEP parametrico e pulito.</p>
+    <p class="lead">Una scansione 3D rumorosa, disallineata e con zone mancanti di un coperchio pompa, ricostruita come STEP parametrico modificabile e confrontata con tutti i 28.579 punti.</p>
     <p class="byline">Un progetto di <a href="https://www.linkedin.com/in/alonso-cortes-eng" target="_blank" rel="noopener">Alonso Cortés</a>, fondatore di Corso4</p>
+    <a class="dl" style="max-width:560px;margin-top:28px" href="../../assets/docs/scan-step.pdf" target="_blank" rel="noopener"><span>↓</span><b>Scarica il disegno di produzione</b><em>PDF · 1 pagina · 188 KB</em></a>
   </section>
-  <div class="wrap"><figure class="hero-img"><img src="../../assets/proyectos/scan-step/1.webp" alt="Scan to Parametric STEP"></figure></div>
+  <div class="wrap"><figure class="hero-img"><img src="../../assets/proyectos/scan-step/render.webp" alt="Render in Fusion del coperchio pompa ricostruito come pezzo in alluminio lavorato"></figure></div>
   <div class="wrap"><div class="stats"><div><strong>28,579</strong><span>punti di scansione verificati</span></div><div><strong>0.02 mm</strong><span>deviazione media</span></div><div><strong>&lt; 0.07 mm</strong><span>per il 95% dei punti</span></div></div></div>
   <section class="wrap body">
     <aside class="facts">
-      <div><h4>Categoria</h4><p>Ingegneria</p></div>
-      <div><h4>Strumenti</h4><p>FreeCAD · Reverse engineering</p></div>
+      <div><h4>Categoria</h4><p>Reverse engineering</p></div>
+      <div><h4>Strumenti</h4><p>FreeCAD · Python · Fusion (render)</p></div>
       <div><h4>Consegne</h4><ul><li>STEP</li><li>File FreeCAD</li><li>Disegno A3 con sezione</li><li>Report di fitting</li></ul></div>
     </aside>
     <div class="text">
-      <h2>La richiesta</h2><p>Una scansione 3D rumorosa, disallineata e con zone mancanti di un coperchio pompa doveva diventare un modello CAD modificabile.</p>
-      <h2>Cosa ho fatto</h2><ul class="did"><li>Ho allineato la scansione e ricostruito ogni feature: piani, cilindri, schema dei fori e nervature.</li><li>Ho arrotondato i valori ricavati all'intento progettuale (109,99 → Ø110).</li><li>Ho ricostruito un modello parametrico guidato da foglio di calcolo.</li><li>L'ho confrontato con ogni punto della scansione.</li></ul>
-      <a class="dl" href="../../assets/docs/scan-step.pdf" target="_blank" rel="noopener"><span>↓</span><b>Scarica il disegno di produzione</b><em>PDF · 1 pagina · 188 KB</em></a>
+      <h2>La scansione</h2>
+      <p>Il punto di partenza era una scansione di punti rumorosa, disallineata e con zone mancanti, non un modello CAD utilizzabile.</p>
+      <h2>La ricostruzione</h2>
+      <p>Ho allineato la scansione, ricostruito ogni feature (piani, cilindri, schema dei fori e nervature) e arrotondato i valori all'intento progettuale, per esempio 109,99 → Ø110. Il risultato è un modello parametrico guidato da foglio di calcolo.</p>
+      <h2>La verifica</h2>
+      <p>Il modello è stato confrontato con ogni punto della scansione: deviazione media di 0,02 mm e meno di 0,07 mm per il 95% dei punti. Un disegno di produzione con sezione completa il pacchetto.</p>
+      <h2>Cosa resta da testare</h2>
+      <p>Il fitting è verificato sulla scansione, quindi la sua precisione dipende dallo scanner. Gli accoppiamenti critici vanno misurati sul pezzo reale prima della lavorazione.</p>
     </div>
   </section>
   <section class="wrap shots"><h2>Dentro il progetto</h2><div class="gallery"><figure><a href="../../assets/proyectos/scan-step/2.webp" target="_blank" rel="noopener"><img src="../../assets/proyectos/scan-step/2.webp" alt="Scan to Parametric STEP — immagine 2" loading="lazy"></a></figure><figure><a href="../../assets/proyectos/scan-step/3.webp" target="_blank" rel="noopener"><img src="../../assets/proyectos/scan-step/3.webp" alt="Scan to Parametric STEP — immagine 3" loading="lazy"></a></figure><figure><a href="../../assets/proyectos/scan-step/4.webp" target="_blank" rel="noopener"><img src="../../assets/proyectos/scan-step/4.webp" alt="Scan to Parametric STEP — immagine 4" loading="lazy"></a></figure><figure><a href="../../assets/proyectos/scan-step/5.webp" target="_blank" rel="noopener"><img src="../../assets/proyectos/scan-step/5.webp" alt="Scan to Parametric STEP — immagine 5" loading="lazy"></a></figure></div></section>

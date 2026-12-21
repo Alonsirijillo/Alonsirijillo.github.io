@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Printable Enclosure — Corso4</title>
-<meta name="description" content="STL checks and assembly fit for a two-part FDM enclosure.">
+<meta name="description" content="A two-part FDM enclosure with a base, a lid and four alignment pins, prepared so both parts print cleanly and close with set clearances.">
 <meta property="og:title" content="Printable Enclosure — Corso4">
-<meta property="og:description" content="STL checks and assembly fit for a two-part FDM enclosure.">
+<meta property="og:description" content="A two-part FDM enclosure with a base, a lid and four alignment pins, prepared so both parts print cleanly and close with set clearances.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://corso4.me/projects/enclosure.html">
-<meta property="og:image" content="https://corso4.me/assets/og/enclosure.jpg">
+<meta property="og:image" content="https://corso4.me/assets/proyectos/enclosure/render.webp">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" hreflang="en" href="https://corso4.me/projects/enclosure.html">
 <link rel="alternate" hreflang="es" href="https://corso4.me/es/projects/enclosure.html">
@@ -35,21 +35,27 @@
   <section class="intro wrap">
     <span class="tag">CAD · 3D printing</span>
     <h1>Printable Enclosure</h1>
-    <p class="lead">STL checks and assembly fit for a two-part FDM enclosure.</p>
+    <p class="lead">A two-part FDM enclosure with a base, a lid and four alignment pins, prepared so both parts print cleanly and close with set clearances.</p>
     <p class="byline">A project by <a href="https://www.linkedin.com/in/alonso-cortes-eng" target="_blank" rel="noopener">Alonso Cortés</a>, founder of Corso4</p>
+    <a class="dl" style="max-width:560px;margin-top:28px" href="../assets/docs/enclosure.pdf" target="_blank" rel="noopener"><span>↓</span><b>Download case study</b><em>PDF · 2 pages · 333 KB</em></a>
   </section>
-  <div class="wrap"><figure class="hero-img"><img src="../assets/proyectos/enclosure/1.webp" alt="Printable Enclosure"></figure></div>
+  <div class="wrap"><figure class="hero-img"><img src="../assets/proyectos/enclosure/render.webp" alt="Fusion render of the two-part printable enclosure with the lid lifted above the base"></figure></div>
   <div class="wrap"><div class="stats"><div><strong>0.25 mm</strong><span>radial clearance</span></div><div><strong>0.30 mm</strong><span>axial clearance</span></div><div><strong>0</strong><span>non-manifold edges</span></div></div></div>
   <section class="wrap body">
     <aside class="facts">
-      <div><h4>Category</h4><p>Engineering</p></div>
-      <div><h4>Tools</h4><p>FreeCAD · Mesh checks</p></div>
+      <div><h4>Category</h4><p>Mechanical product design</p></div>
+      <div><h4>Tools</h4><p>FreeCAD · Mesh checks · Fusion (render)</p></div>
       <div><h4>Deliverables</h4><ul><li>STEP and STL exports</li><li>Native FreeCAD file</li><li>Case study (PDF)</li></ul></div>
     </aside>
     <div class="text">
-      <h2>The brief</h2><p>An independent enclosure sample with a separate base and lid, prepared so both parts print cleanly and close properly.</p>
-      <h2>What I did</h2><ul class="did"><li>Modelled the base and lid with four alignment pins.</li><li>Exported STEP and STL positioned at Z = 0, and checked the meshes: no open boundaries, non-manifold edges or winding conflicts.</li><li>Set nominal clearances of 0.25 mm radially and 0.30 mm axially, with no CAD interference.</li><li>Showed how a broken, open mesh is regenerated from the retained CAD solid.</li></ul>
-      <p class="note">Digital geometry checks only; no physical print or measured fit is claimed.</p><a class="dl" href="../assets/docs/enclosure.pdf" target="_blank" rel="noopener"><span>↓</span><b>Download case study</b><em>PDF · 2 pages · 333 KB</em></a>
+      <h2>The design</h2>
+      <p>A base and a lid that locate on four alignment pins. Nominal clearances are 0.25 mm radially and 0.30 mm axially, with no interference in CAD.</p>
+      <h2>The checks</h2>
+      <p>STEP and STL exported at Z = 0. The meshes have no open boundaries, non-manifold edges or winding conflicts, and a broken mesh can be regenerated from the retained CAD solid.</p>
+      <h2>What you get</h2>
+      <p>STEP and STL for each part, the native FreeCAD file and a two-page case study.</p>
+      <h2>What still needs testing</h2>
+      <p>These are digital geometry checks. The parts have not been printed yet, so the fit should be confirmed on a first print.</p>
     </div>
   </section>
   <section class="wrap shots"><h2>Inside the project</h2><div class="gallery"><figure><a href="../assets/proyectos/enclosure/2.webp" target="_blank" rel="noopener"><img src="../assets/proyectos/enclosure/2.webp" alt="Printable Enclosure — image 2" loading="lazy"></a></figure></div></section>
