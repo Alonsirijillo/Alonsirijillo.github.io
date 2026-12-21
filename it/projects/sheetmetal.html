@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sheet Metal Cover + DXF — Corso4</title>
-<meta name="description" content="Coperchio in Al 5052 da 1,5 mm con sviluppo DXF e linee di piega.">
+<meta name="description" content="Copertura in alluminio da 1,5 mm: dal CAD piegato allo sviluppo DXF verificato, con direzioni di piega e tavola tecnica.">
 <meta property="og:title" content="Sheet Metal Cover + DXF — Corso4">
-<meta property="og:description" content="Coperchio in Al 5052 da 1,5 mm con sviluppo DXF e linee di piega.">
+<meta property="og:description" content="Copertura in alluminio da 1,5 mm: dal CAD piegato allo sviluppo DXF verificato, con direzioni di piega e tavola tecnica.">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="it_IT">
 <meta property="og:url" content="https://corso4.me/it/projects/sheetmetal.html">
@@ -36,12 +36,12 @@
   <section class="intro wrap">
     <span class="tag">CAD · Lamiera</span>
     <h1>Sheet Metal Cover + DXF</h1>
-    <p class="lead">Coperchio in Al 5052 da 1,5 mm con sviluppo DXF e linee di piega.</p>
+    <p class="lead">Copertura ventilata in alluminio sviluppata dal modello 3D piegato allo sviluppo per il taglio laser e alla documentazione di piegatura. La lunghezza dello sviluppo è stata verificata separatamente mediante il calcolo della bend allowance.</p>
     <p class="byline">Un progetto di <a href="https://www.linkedin.com/in/alonso-cortes-eng" target="_blank" rel="noopener">Alonso Cortés</a>, fondatore di Corso4</p>
-    <a class="dl" style="max-width:560px;margin-top:28px" href="../../assets/docs/sheetmetal.pdf" target="_blank" rel="noopener"><span>↓</span><b>Scarica il disegno per l'officina</b><em>PDF · 1 pagina · 117 KB</em></a>
+    <a class="dl" style="max-width:560px;margin-top:28px" href="../../assets/docs/sheetmetal.pdf" target="_blank" rel="noopener"><span>↓</span><b>Scarica la tavola tecnica (esempio)</b><em>PDF · 1 pagina · 117 KB</em></a>
   </section>
-  <div class="wrap"><figure class="hero-img"><img src="../../assets/proyectos/sheetmetal/1.webp" alt="Sheet Metal Cover + DXF"></figure></div>
-  <div class="wrap"><div class="stats"><div><strong>160 × 257.57</strong><span>mm di sviluppo</span></div><div><strong>0.44</strong><span>Fattore K</span></div><div><strong>Verificato a mano</strong><span>lunghezza sviluppata vs compensazione di piega</span></div></div></div>
+  <div class="wrap"><figure class="hero-img"><img src="../../assets/proyectos/sheetmetal/render.webp" alt="Render di studio derivato dal CAD della copertura in lamiera con feritoie, aperture per display e cavi e flange di fissaggio"></figure></div>
+  <div class="wrap"><div class="stats"><div><strong>1,5 mm</strong><span>spessore lamiera Al 5052</span></div><div><strong>160 × 257,57</strong><span>sviluppo piano, mm</span></div><div><strong>0,44</strong><span>fattore K adottato</span></div></div></div>
   <section class="wrap body">
     <aside class="facts">
       <div><h4>Categoria</h4><p>Ingegneria</p></div>
@@ -49,11 +49,17 @@
       <div><h4>Consegne</h4><ul><li>Sviluppo DXF (contorno e layer di piega su/giù)</li><li>STEP piegato e sviluppato</li><li>File FreeCAD</li><li>Disegno A3</li></ul></div>
     </aside>
     <div class="text">
-      <h2>La richiesta</h2><p>Un coperchio per involucro in lamiera di Al 5052 da 1,5 mm, pronto per taglio laser e piegatura.</p>
-      <h2>Cosa ho fatto</h2><ul class="did"><li>Ho progettato un pannello superiore, 2 pareti piegate e 2 alette di fissaggio con scarichi di piega.</li><li>Ho aggiunto feritoie di ventilazione, fori per pressacavi, una finestra per il display e fori di fissaggio.</li><li>L'ho sviluppata con fattore K 0,44 e ho verificato a mano la lunghezza sviluppata rispetto alla compensazione di piega.</li></ul>
+      <h2>Il design</h2>
+      <p>La copertura presenta un pannello superiore ventilato, due pareti piegate con aperture per gli equipaggiamenti e due flange di fissaggio con scarichi di piega. Lo STEP piegato definisce le interfacce finali; lo STEP piano e il DXF definiscono lo sviluppo della lamiera.</p>
+      <h2>Verifica dello sviluppo</h2>
+      <p>Per l’alluminio 5052-H32 di spessore 1,5 mm, lo sviluppo modellato misura 160 × 257,57 mm. Quattro pieghe da 90°, con raggio interno nominale di 1,5 mm e K = 0,44, danno una bend allowance di 3,393 mm per piega. Il calcolo manuale (244 mm di tratti rettilinei più le quattro pieghe) coincide con lo sviluppo CAD alla precisione indicata. Il DXF separa il contorno di taglio dalle linee di piega verso l’alto e verso il basso, così da rivedere la sequenza di formatura con l’officina.</p>
+      <h2>Documentazione di ingegneria</h2>
+      <p>Il progetto include STEP piegato e piano, file FreeCAD modificabile, DXF strutturato per layer e tavola tecnica A3. I deliverable documentano geometria e contesto produttivo, non soltanto l’aspetto del componente.</p>
+      <h2>Cosa resta da verificare</h2>
+      <p>È un esempio di progettazione digitale, non un componente fabbricato. Prima del taglio e della piegatura, l’officina deve confermare lo stato del materiale, il raggio di piega, gli utensili, il fattore K e le tolleranze effettive.</p>
     </div>
   </section>
-  <section class="wrap shots"><h2>Dentro il progetto</h2><div class="gallery"><figure><a href="../../assets/proyectos/sheetmetal/2.webp" target="_blank" rel="noopener"><img src="../../assets/proyectos/sheetmetal/2.webp" alt="Sheet Metal Cover + DXF — immagine 2" loading="lazy"></a></figure><figure><a href="../../assets/proyectos/sheetmetal/3.webp" target="_blank" rel="noopener"><img src="../../assets/proyectos/sheetmetal/3.webp" alt="Sheet Metal Cover + DXF — immagine 3" loading="lazy"></a></figure><figure><a href="../../assets/proyectos/sheetmetal/4.webp" target="_blank" rel="noopener"><img src="../../assets/proyectos/sheetmetal/4.webp" alt="Sheet Metal Cover + DXF — immagine 4" loading="lazy"></a></figure><figure><a href="../../assets/proyectos/sheetmetal/5.webp" target="_blank" rel="noopener"><img src="../../assets/proyectos/sheetmetal/5.webp" alt="Sheet Metal Cover + DXF — immagine 5" loading="lazy"></a></figure></div></section>
+  <section class="wrap shots"><h2>Dentro il progetto</h2><div class="gallery"><figure><a href="../../assets/proyectos/sheetmetal/2.webp" target="_blank" rel="noopener"><img src="../../assets/proyectos/sheetmetal/2.webp" alt="Sviluppo piano DXF" loading="lazy"></a></figure><figure><a href="../../assets/proyectos/sheetmetal/3.webp" target="_blank" rel="noopener"><img src="../../assets/proyectos/sheetmetal/3.webp" alt="Verifica della bend allowance e della lunghezza" loading="lazy"></a></figure><figure><a href="../../assets/proyectos/sheetmetal/4.webp" target="_blank" rel="noopener"><img src="../../assets/proyectos/sheetmetal/4.webp" alt="Tavola tecnica A3" loading="lazy"></a></figure><figure><a href="../../assets/proyectos/sheetmetal/5.webp" target="_blank" rel="noopener"><img src="../../assets/proyectos/sheetmetal/5.webp" alt="Vista CAD della copertura piegata" loading="lazy"></a></figure></div></section>
   <nav class="pager wrap">
     <a href="scan-step.html"><span>← Precedente</span>Scan to Parametric STEP</a>
     <a href="diffuser.html" class="next"><span>Successivo →</span>Diffuser Flow Study</a>

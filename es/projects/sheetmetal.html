@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sheet Metal Cover + DXF — Corso4</title>
-<meta name="description" content="Tapa de Al 5052 de 1.5 mm con desarrollo en DXF y líneas de doblez.">
+<meta name="description" content="Cubierta de aluminio de 1,5 mm: del CAD plegado al desarrollo DXF comprobado, con direcciones de pliegue y plano técnico.">
 <meta property="og:title" content="Sheet Metal Cover + DXF — Corso4">
-<meta property="og:description" content="Tapa de Al 5052 de 1.5 mm con desarrollo en DXF y líneas de doblez.">
+<meta property="og:description" content="Cubierta de aluminio de 1,5 mm: del CAD plegado al desarrollo DXF comprobado, con direcciones de pliegue y plano técnico.">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="es_MX">
 <meta property="og:url" content="https://corso4.me/es/projects/sheetmetal.html">
@@ -36,12 +36,12 @@
   <section class="intro wrap">
     <span class="tag">CAD · Chapa</span>
     <h1>Sheet Metal Cover + DXF</h1>
-    <p class="lead">Tapa de Al 5052 de 1.5 mm con desarrollo en DXF y líneas de doblez.</p>
+    <p class="lead">Cubierta ventilada de aluminio desarrollada desde el modelo 3D plegado hasta la desarrollo para corte láser y documentación de plegado. La longitud del desarrollo se comprobó de forma independiente mediante el cálculo de la longitud de arco de la fibra neutra (bend allowance).</p>
     <p class="byline">Un proyecto de <a href="https://www.linkedin.com/in/alonso-cortes-eng" target="_blank" rel="noopener">Alonso Cortés</a>, fundador de Corso4</p>
-    <a class="dl" style="max-width:560px;margin-top:28px" href="../../assets/docs/sheetmetal.pdf" target="_blank" rel="noopener"><span>↓</span><b>Descargar plano para taller</b><em>PDF · 1 página · 117 KB</em></a>
+    <a class="dl" style="max-width:560px;margin-top:28px" href="../../assets/docs/sheetmetal.pdf" target="_blank" rel="noopener"><span>↓</span><b>Descargar plano técnico (muestra)</b><em>PDF · 1 página · 117 KB</em></a>
   </section>
-  <div class="wrap"><figure class="hero-img"><img src="../../assets/proyectos/sheetmetal/1.webp" alt="Sheet Metal Cover + DXF"></figure></div>
-  <div class="wrap"><div class="stats"><div><strong>160 × 257.57</strong><span>mm de desarrollo</span></div><div><strong>0.44</strong><span>Factor K</span></div><div><strong>Verificado a mano</strong><span>longitud desarrollada vs. compensación de doblez</span></div></div></div>
+  <div class="wrap"><figure class="hero-img"><img src="../../assets/proyectos/sheetmetal/render.webp" alt="Render de estudio basado en el CAD de la cubierta de chapa: ventilación, ventana de pantalla, entradas de cable y pestañas de montaje"></figure></div>
+  <div class="wrap"><div class="stats"><div><strong>1,5 mm</strong><span>espesor de chapa Al 5052</span></div><div><strong>160 × 257,57</strong><span>desarrollo, mm</span></div><div><strong>0,44</strong><span>factor K adoptado</span></div></div></div>
   <section class="wrap body">
     <aside class="facts">
       <div><h4>Categoría</h4><p>Ingeniería</p></div>
@@ -49,11 +49,17 @@
       <div><h4>Entregables</h4><ul><li>Desarrollo en DXF (contorno y capas de doblez arriba/abajo)</li><li>STEP doblado y desarrollado</li><li>Archivo FreeCAD</li><li>Plano A3</li></ul></div>
     </aside>
     <div class="text">
-      <h2>El encargo</h2><p>Una tapa de gabinete en chapa de Al 5052 de 1.5 mm, lista para corte láser y doblado.</p>
-      <h2>Qué hice</h2><ul class="did"><li>Diseñé un panel superior, 2 paredes dobladas y 2 pestañas de fijación con alivios de doblez.</li><li>Agregué ranuras de ventilación, agujeros para prensaestopas, una ventana para pantalla y agujeros de fijación.</li><li>La desarrollé con factor K 0.44 y verifiqué a mano la longitud desarrollada contra la compensación de doblez.</li></ul>
+      <h2>El diseño</h2>
+      <p>La cubierta cuenta con un panel superior ventilado, dos paredes plegadas con aberturas para equipos y dos pestañas de montaje, con alivios de pliegue. El STEP plegado define las interfaces finales; el STEP plano y el DXF definen el desarrollo de la chapa.</p>
+      <h2>Comprobación del desarrollo</h2>
+      <p>Para el aluminio 5052-H32 de 1,5 mm, el desarrollo modelado es de 160 × 257,57 mm. Cuatro pliegues de 90°, con radio interior nominal de 1,5 mm y K = 0,44, aportan una longitud de arco de la fibra neutra de 3,393 mm por pliegue. El cálculo manual (244 mm de tramos rectos más los cuatro pliegues) coincide con el desarrollo CAD a la precisión mostrada. El DXF separa el contorno de corte de las líneas de pliegue hacia arriba y hacia abajo para revisar la secuencia de conformado con el taller.</p>
+      <h2>Documentación de ingeniería</h2>
+      <p>El proyecto incluye STEP plegado y plano, archivo editable de FreeCAD, DXF por capas y un plano técnico A3. Los entregables documentan la geometría y los requisitos de fabricación, no solo el aspecto de la pieza.</p>
+      <h2>Qué falta validar</h2>
+      <p>Es una muestra de diseño digital, no una pieza fabricada. Antes del corte y plegado, el taller debe confirmar el estado del material, radio de pliegue, herramienta, factor K y tolerancias reales.</p>
     </div>
   </section>
-  <section class="wrap shots"><h2>Dentro del proyecto</h2><div class="gallery"><figure><a href="../../assets/proyectos/sheetmetal/2.webp" target="_blank" rel="noopener"><img src="../../assets/proyectos/sheetmetal/2.webp" alt="Sheet Metal Cover + DXF — imagen 2" loading="lazy"></a></figure><figure><a href="../../assets/proyectos/sheetmetal/3.webp" target="_blank" rel="noopener"><img src="../../assets/proyectos/sheetmetal/3.webp" alt="Sheet Metal Cover + DXF — imagen 3" loading="lazy"></a></figure><figure><a href="../../assets/proyectos/sheetmetal/4.webp" target="_blank" rel="noopener"><img src="../../assets/proyectos/sheetmetal/4.webp" alt="Sheet Metal Cover + DXF — imagen 4" loading="lazy"></a></figure><figure><a href="../../assets/proyectos/sheetmetal/5.webp" target="_blank" rel="noopener"><img src="../../assets/proyectos/sheetmetal/5.webp" alt="Sheet Metal Cover + DXF — imagen 5" loading="lazy"></a></figure></div></section>
+  <section class="wrap shots"><h2>Dentro del proyecto</h2><div class="gallery"><figure><a href="../../assets/proyectos/sheetmetal/2.webp" target="_blank" rel="noopener"><img src="../../assets/proyectos/sheetmetal/2.webp" alt="Desarrollo plano DXF" loading="lazy"></a></figure><figure><a href="../../assets/proyectos/sheetmetal/3.webp" target="_blank" rel="noopener"><img src="../../assets/proyectos/sheetmetal/3.webp" alt="Comprobación de la longitud desarrollada en el pliegue" loading="lazy"></a></figure><figure><a href="../../assets/proyectos/sheetmetal/4.webp" target="_blank" rel="noopener"><img src="../../assets/proyectos/sheetmetal/4.webp" alt="Plano técnico A3" loading="lazy"></a></figure><figure><a href="../../assets/proyectos/sheetmetal/5.webp" target="_blank" rel="noopener"><img src="../../assets/proyectos/sheetmetal/5.webp" alt="Vista CAD de la cubierta plegada" loading="lazy"></a></figure></div></section>
   <nav class="pager wrap">
     <a href="scan-step.html"><span>← Anterior</span>Scan to Parametric STEP</a>
     <a href="diffuser.html" class="next"><span>Siguiente →</span>Diffuser Flow Study</a>
