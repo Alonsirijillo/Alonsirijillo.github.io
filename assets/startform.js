@@ -10,7 +10,7 @@
     en: {
       title: 'Start a project', intro: 'Tell me what you need. I reply within 24 hours with questions or a fixed quote.',
       name: 'Name', email: 'E-mail', company: 'Company', opt: 'optional', service: 'Service',
-      services: ['CAD design and drawings', 'Simulation (FEA / CFD)', 'Data and dashboards', 'Not sure yet'],
+      services: ['3D CAD modeling', 'Technical drawings', 'Sheet metal and DXF', 'Scan / STL to STEP', 'Not sure yet'],
       timeline: 'Timeline', timelines: ['As soon as possible', 'Within 2 weeks', 'Within a month', 'Flexible'],
       files: 'Link to your files', filesPh: 'Google Drive, WeTransfer, Dropbox…',
       details: 'Project details', detailsPh: 'What are you building, what do you need from me, and in which format?',
@@ -23,7 +23,7 @@
     es: {
       title: 'Iniciar un proyecto', intro: 'Cuéntame qué necesitas. Respondo en menos de 24 horas con preguntas o un presupuesto cerrado.',
       name: 'Nombre', email: 'Correo', company: 'Empresa', opt: 'opcional', service: 'Servicio',
-      services: ['Diseño CAD y planos', 'Simulación (FEA / CFD)', 'Datos y dashboards', 'Aún no lo sé'],
+      services: ['Modelado CAD 3D', 'Planos técnicos', 'Chapa metálica y DXF', 'Escaneo / STL a STEP', 'Aún no lo sé'],
       timeline: 'Plazo', timelines: ['Lo antes posible', 'En 2 semanas', 'En un mes', 'Flexible'],
       files: 'Enlace a tus archivos', filesPh: 'Google Drive, WeTransfer, Dropbox…',
       details: 'Detalles del proyecto', detailsPh: '¿Qué estás desarrollando, qué necesitas de mí y en qué formato?',
@@ -36,7 +36,7 @@
     it: {
       title: 'Avvia un progetto', intro: 'Raccontami di cosa hai bisogno. Rispondo entro 24 ore con domande o un preventivo fisso.',
       name: 'Nome', email: 'E-mail', company: 'Azienda', opt: 'facoltativo', service: 'Servizio',
-      services: ['Progettazione CAD e disegni', 'Simulazione (FEA / CFD)', 'Dati e dashboard', 'Non lo so ancora'],
+      services: ['Modellazione CAD 3D', 'Disegni tecnici', 'Lamiera e DXF', 'Scansione / STL a STEP', 'Non lo so ancora'],
       timeline: 'Tempistica', timelines: ['Il prima possibile', 'Entro 2 settimane', 'Entro un mese', 'Flessibile'],
       files: 'Link ai tuoi file', filesPh: 'Google Drive, WeTransfer, Dropbox…',
       details: 'Dettagli del progetto', detailsPh: 'Cosa stai sviluppando, di cosa hai bisogno e in quale formato?',
