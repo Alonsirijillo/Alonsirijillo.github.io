@@ -218,6 +218,45 @@ section:not(.contact) .btn.ghost::after{content:" →"}
 #about h2{text-transform:none;font-size:clamp(1.8rem,3.4vw,2.6rem);letter-spacing:-.02em}
 </style>
 <style>.nav .lang{display:flex;gap:12px;align-items:center}.nav .lang a{display:inline-block!important;padding:0!important;opacity:.55;font-size:.85em;letter-spacing:.04em}.nav .lang a.cur{opacity:1;font-weight:600}@media(max-width:820px){.nav .lang{padding:14px 24px 18px}}</style>
+<style>
+/* Portada: rueda a sangre completa */
+header{background:#0d1115!important;border-bottom:1px solid rgba(255,255,255,.14)!important;backdrop-filter:none}
+header .nav,.hx-in,.hx-strip .in{max-width:none;padding-left:max(24px,5vw);padding-right:max(24px,5vw)}
+.nav ul a{color:#d5d9e0!important}
+.hx{position:relative;overflow:hidden;padding:0;border:0;color:#f6f5f1;height:max(560px,min(calc(100svh - 168px),52vw));
+ background:radial-gradient(ellipse at 66% 50%,#1d252b 0%,#12181c 45%,#0d1115 100%)}
+.hx-in{position:relative;height:100%;display:flex;flex-direction:column;justify-content:center;pointer-events:none;z-index:2}
+.hx-in a,.hx-in button{pointer-events:auto}
+.hx-wheel{position:absolute;left:39vw;top:50%;width:69vw;aspect-ratio:1;transform:translateY(-50%);cursor:pointer;border-radius:50%;filter:drop-shadow(0 30px 60px rgba(0,0,0,.6))}
+.hx-wheel img{position:absolute;inset:0;width:100%;height:100%;user-select:none;-webkit-user-drag:none;pointer-events:none}
+.hx-wheel .spin{will-change:transform}
+.hx .eye{font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin-bottom:clamp(20px,2.6vw,44px)}
+.hx .eye::before{content:"";display:inline-block;width:24px;height:1px;background:#9fb3ea;vertical-align:middle;margin-right:12px}
+.hx h1{font-family:"Archivo Black","Arial Black",Inter,sans-serif;font-weight:400;font-size:clamp(3rem,var(--h,6.7vw),15rem);line-height:.92;letter-spacing:-.055em;margin-left:-.04em}
+.hx h1 span{display:block}
+.hx p.sub{font-size:clamp(1rem,1.25vw,2.2rem);line-height:1.5;color:#d5d9e0;max-width:19em;margin:clamp(20px,2vw,34px) 0 clamp(24px,2.6vw,44px)}
+.hx .go{align-self:flex-start;font-weight:700;text-decoration:none;padding:8px 0;border-bottom:1px solid #b9c6ee;display:inline-flex;gap:22px}
+.hx .go:hover{color:#b9c6ee}
+.hx .case{position:absolute;left:max(24px,5vw);bottom:26px;font-size:.8rem;color:#aab2bd;text-decoration:none;border-bottom:1px solid transparent}
+.hx .case:hover{border-color:currentColor;color:#fff}
+.hx .turn{position:absolute;right:max(24px,5vw);bottom:20px;min-height:44px;padding:0 20px;border-radius:999px;border:1px solid rgba(255,255,255,.55);background:rgba(13,17,21,.72);color:#fff;font:600 .78rem Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
+.hx .turn:hover{background:#fff;color:#0d1115}
+.hx :focus-visible{outline:2px solid #b9c6ee;outline-offset:4px}
+.hx-strip{background:#f1f0ea;padding:0;border:0}
+.hx-strip .in{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:99px;padding-top:18px;padding-bottom:18px;padding-right:calc(max(24px,5vw) + 48px)}
+.hx-strip b{font-size:clamp(1.15rem,1.6vw,1.7rem);letter-spacing:-.025em;line-height:1.2}
+.hx-strip span{font-size:.9rem;color:#4a5262}
+@media(max-width:760px){
+ .hx{height:auto;min-height:0}
+ .hx-in{height:auto;padding-top:44px;padding-bottom:calc(92vw + 30px);display:block}
+ .hx h1{font-size:clamp(2.6rem,var(--hm,13.4vw),6rem)}
+ .hx .go{display:inline-flex}
+ .hx-wheel{left:50%;top:auto;bottom:-32vw;width:126vw;transform:translateX(-38%)}
+ .hx .case{display:none}
+ .hx .turn{bottom:18px;right:auto;left:24px}
+ .hx-strip .in{display:block;padding-right:96px}.hx-strip span{display:block;margin-top:6px}
+}
+</style>
 </head>
 <body>
 
@@ -239,29 +278,22 @@ section:not(.contact) .btn.ghost::after{content:" →"}
 <main id="top">
 
   <!-- 1. HERO -->
-  <section class="hero">
-    <div class="wrap">
-      <div class="hero-intro">
-        <p class="eyebrow" style="margin:0">Progettazione meccanica CAD</p>
-        <h1>Dal concetto al disegno per la produzione.</h1>
-        <p class="sub">Uno studio guidato da Alonso Cortés, ingegnere meccanico a Milano.</p>
-      </div>
-      <div class="split">
-        <div class="panel cad" id="cadPanel">
-          <div class="wheel" aria-hidden="true">
-            <img class="spin" src="../assets/disco.webp" alt="">
-            <img src="../assets/caliper.webp" alt="">
-            <img class="spin" src="../assets/llanta.webp?v=2" alt="">
-          </div>
-          <span class="wheel-hint">Clicca per girare</span>
-          <span class="kicker">Ingegneria</span>
-          <p class="ph">Design</p>
-          <p>CAD 3D, disegni tecnici e file pronti per la produzione.</p>
-          <a class="btn" href="#services">Servizi CAD</a>
-        </div>
-      </div>
+  <section class="hx" id="cadPanel" style="--h:7.2vw;--hm:14.6vw">
+    <div class="hx-wheel" aria-hidden="true">
+      <img class="spin" src="../assets/hero/disco-2400.webp" srcset="../assets/hero/disco-1200.webp 1200w, ../assets/hero/disco-2400.webp 2400w, ../assets/hero/disco-4000.webp 4000w" sizes="(max-width:760px) 126vw, 69vw" alt="" decoding="async">
+      <img src="../assets/hero/caliper-2400.webp" srcset="../assets/hero/caliper-1200.webp 1200w, ../assets/hero/caliper-2400.webp 2400w, ../assets/hero/caliper-4000.webp 4000w" sizes="(max-width:760px) 126vw, 69vw" alt="" decoding="async">
+      <img class="spin" src="../assets/hero/llanta-2400.webp" srcset="../assets/hero/llanta-1200.webp 1200w, ../assets/hero/llanta-2400.webp 2400w, ../assets/hero/llanta-4000.webp 4000w" sizes="(max-width:760px) 126vw, 69vw" alt="" decoding="async">
+    </div>
+    <div class="hx-in">
+      <p class="eye">Studio di ingegneria meccanica</p>
+      <h1><span>Ingegneria</span> <span>CAD.</span></h1>
+      <p class="sub">CAD meccanico e disegni tecnici, dal primo concetto all’assieme completo.</p>
+      <a class="go" href="#projects">Vedi i progetti <span aria-hidden="true">→</span></a>
+      <a class="case" href="projects/wheel-brake.html">Nell’immagine: ruota e freno</a>
+      <button class="turn" type="button">Clicca per girare</button>
     </div>
   </section>
+  <div class="hx-strip"><div class="in"><b>Dal concetto al disegno per la produzione.</b><span>Guidato da Alonso Cortés, ingegnere meccanico a Milano</span></div></div>
 
   <!-- 1b. STATS -->
   <section class="stats" aria-label="Numeri chiave"><div class="wrap">
@@ -415,12 +447,11 @@ section:not(.contact) .btn.ghost::after{content:" →"}
     requestAnimationFrame(frame);
   }
   requestAnimationFrame(frame);
-  panel.addEventListener('mouseenter',()=>hover=true);
-  panel.addEventListener('mouseleave',()=>hover=false);
-  panel.addEventListener('click',e=>{
-    if(reduce||e.target.closest('.btn')) return;
-    vel=Math.max(vel,1600);
-  });
+  const wheel=panel.querySelector('.hx-wheel'),turn=panel.querySelector('.turn');
+  wheel.addEventListener('mouseenter',()=>hover=true);
+  wheel.addEventListener('mouseleave',()=>hover=false);
+  const spin=()=>{if(reduce)ang+=45;else vel=Math.max(vel,1600);};
+  wheel.addEventListener('click',spin);turn.addEventListener('click',spin);
 })();
 </script>
 <script>(function(){var g=document.querySelector('.projects'),b=document.querySelector('.load');function open(){g.classList.add('open');b.hidden=true;}
