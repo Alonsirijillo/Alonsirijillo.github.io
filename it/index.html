@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Corso4 — Consulenza ingegneristica e dati</title>
-<meta name="description" content="Progettazione CAD, disegni tecnici e strumenti dati (Power BI, Airtable, Notion) per team di prodotto e operations.">
+<title>Corso4 | Progettazione meccanica CAD</title>
+<meta name="description" content="CAD per componenti, assiemi e lamiera.">
 <meta name="google-site-verification" content="6OJJFc2n7ZdQBW6DQLVEBbLWayadtjAgTvUbR6_Hn9I">
 <link rel="alternate" hreflang="en" href="https://corso4.me/">
 <link rel="alternate" hreflang="es" href="https://corso4.me/es/">
@@ -20,8 +20,8 @@
 <meta property="og:locale" content="it_IT">
 <meta property="og:url" content="https://corso4.me/it/">
 <meta property="og:site_name" content="Corso4">
-<meta property="og:title" content="Corso4 — Consulenza ingegneristica e dati">
-<meta property="og:description" content="Progettazione CAD, disegni tecnici e strumenti dati (Power BI, Airtable, Notion) per team di prodotto e operations.">
+<meta property="og:title" content="Corso4 | Progettazione meccanica CAD">
+<meta property="og:description" content="CAD per componenti, assiemi e lamiera.">
 <meta property="og:image" content="https://corso4.me/assets/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -120,7 +120,7 @@
   }
 
   /* Services */
-  .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:56px}
+  .grid-2{display:grid;grid-template-columns:1fr;gap:24px;margin-top:40px}
   .card{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:36px}
   .card ul{list-style:none;margin-top:16px}
   .card li{padding:10px 0;border-top:1px solid var(--line);color:var(--muted)}
@@ -242,8 +242,8 @@ section:not(.contact) .btn.ghost::after{content:" →"}
   <section class="hero">
     <div class="wrap">
       <div class="hero-intro">
-        <p class="eyebrow" style="margin:0">Consulenza ingegneristica e dati</p>
-        <h1>Dall'idea al CAD pronto per la produzione.<br>Da dati disordinati a dashboard chiare.</h1>
+        <p class="eyebrow" style="margin:0">Progettazione meccanica CAD</p>
+        <h1>Dal concetto al disegno per la produzione.</h1>
         <p class="sub">Uno studio guidato da Alonso Cortés, ingegnere meccanico a Milano.</p>
       </div>
       <div class="split">
@@ -259,24 +259,13 @@ section:not(.contact) .btn.ghost::after{content:" →"}
           <p>CAD 3D, disegni tecnici e file pronti per la produzione.</p>
           <a class="btn" href="#services">Servizi CAD</a>
         </div>
-        <div class="panel data" id="dataPanel">
-          <div class="screens" aria-hidden="true">
-            <div class="screen"><img src="../assets/dash-powerbi.webp" alt=""></div>
-            <div class="screen back"><img src="../assets/dash-airtable.webp" alt=""></div>
-          </div>
-          <span class="wheel-hint">Clicca per cambiare</span>
-          <span class="kicker">Operazioni</span>
-          <p class="ph">Dati</p>
-          <p>Dashboard Power BI, CRM su Airtable e sistemi Notion.</p>
-          <a class="btn" href="#services">Servizi dati</a>
-        </div>
       </div>
     </div>
   </section>
 
   <!-- 1b. STATS -->
   <section class="stats" aria-label="Numeri chiave"><div class="wrap">
-    <div class="stat"><b>22</b><span>Casi pubblicati</span></div>
+    <div class="stat"><b>17</b><span>Casi pubblicati</span></div>
     <div class="stat"><b>−81%</b><span>Massa · riprogettazione GE bracket</span></div>
     <div class="stat"><b>24 h</b><span>Per un preventivo fisso</span></div>
     <div class="stat"><b>3</b><span>Lingue · EN · ES · IT</span></div>
@@ -286,28 +275,16 @@ section:not(.contact) .btn.ghost::after{content:" →"}
   <section id="services" class="alt">
     <div class="wrap">
       <p class="eyebrow">Servizi</p>
-      <h2>Due aree, un solo ingegnere.</h2>
+      <h2>Progettazione e documentazione</h2>
       <div class="grid-2">
         <div class="card">
           <h3>Ingegneria</h3>
-          <p class="lead">Modelli 3D e disegni tecnici pronti per la produzione, per prototipi, stampa 3D e CNC. Consegnati in STEP, STL, DXF e PDF.</p>
+          <p class="lead">Modelli 3D e disegni tecnici per componenti e assiemi meccanici. Le consegne possono includere STEP, DXF e PDF.</p>
           <ul>
             <li>Modellazione CAD 3D</li>
             <li>Disegni tecnici</li>
-            <li>Preparazione per la stampa 3D</li>
             <li>Lamiera e DXF</li>
             <li>Scan / STL → STEP</li>
-            <li>CFD (OpenFOAM)</li>
-          </ul>
-        </div>
-        <div class="card">
-          <h3>Dati</h3>
-          <p class="lead">Dashboard e sistemi leggeri che sostituiscono il caos dei fogli di calcolo, realizzati in Power BI, Airtable e Notion.</p>
-          <ul>
-            <li>Dashboard Power BI</li>
-            <li>CRM su Airtable</li>
-            <li>Sistemi Notion</li>
-            <li>Pulizia dati in Excel</li>
           </ul>
         </div>
       </div>
@@ -323,35 +300,24 @@ section:not(.contact) .btn.ghost::after{content:" →"}
     <div class="wrap">
       <p class="eyebrow">Lavori selezionati</p>
       <h2>Progetti</h2>
-      <div class="filters">
-        <button class="on" data-f="all">Tutti</button><button data-f="cad">CAD</button><button data-f="sim">Simulazione</button><button data-f="data">Dati</button>
-      </div>
       <div class="projects">
         <a class="project" data-cat="cad" href="projects/retractable-leash.html"><div class="media"><img src="../assets/proyectos/retractable-leash/assembly.png" alt="Retractable leash V3 CAD assembly" loading="lazy" style="object-fit:contain;background:#121419;padding:12px"></div><span class="tag">CAD &middot; Mechanism design</span><h3>Retractable Leash Mechanism</h3><p>Hook pivot redesign, checked at sampled angles in Fusion.</p></a>
         <a class="project" data-cat="cad" href="projects/axial-fan.html"><div class="media"><img src="../assets/proyectos/axial-fan/render.webp" alt="Render in Fusion del ventilatore assiale BLDC" loading="lazy" style="object-fit:contain;background:#f4f7fa"></div><span class="tag">CAD &middot; Drawings</span><h3>Axial BLDC Fan 120 mm</h3><p>Seven-blade rotor, V5 hub clearance fix and a FreeCAD drawing set.</p></a>
         <a class="project" data-cat="cad" href="projects/watch-case.html"><div class="media"><img src="../assets/proyectos/watch-case/render.webp" alt="Render in Fusion della cassa in titanio" loading="lazy" style="object-fit:contain;background:#f4f7fa"></div><span class="tag">CAD &middot; Design di prodotto</span><h3>Titanium Watch Case 42 mm</h3><p>Cassa in Ti-6Al-4V per un movimento NH35A: fondello a vite verificato in 125 posizioni.</p></a>
         <a class="project" data-cat="cad sim" href="projects/ge-bracket.html"><div class="media"><img src="../assets/proyectos/ge-bracket.webp" alt="GE Jet Engine Bracket" loading="lazy"></div><span class="tag">CAD · Generative design</span><h3>GE Jet Engine Bracket</h3><p>Riprogettazione generativa in Ti-6Al-4V: 81% più leggero, verificata in CalculiX.</p></a>
-        <a class="project" data-cat="cad" href="projects/steering-wheel.html"><div class="media"><img src="../assets/proyectos/steering-wheel/render.webp" alt="Formula Steering Wheel" loading="lazy"></div><span class="tag">CAD · Stampa 3D</span><h3>Formula Steering Wheel</h3><p>SW-01: 11 pulsanti, 19 parti STL su 9 piatti di stampa FDM.</p></a>
+        <a class="project" data-cat="cad" href="projects/steering-wheel.html"><div class="media"><img src="../assets/proyectos/steering-wheel/render.webp" alt="Formula Steering Wheel" loading="lazy"></div><span class="tag">CAD · Prototipazione</span><h3>Formula Steering Wheel</h3><p>SW-01: 11 pulsanti, 19 parti STL su 9 piatti di stampa FDM.</p></a>
         <a class="project" data-cat="cad sim" href="projects/bracket-fea.html"><div class="media"><img src="../assets/proyectos/bracket-fea.webp?v=2" alt="Motor Bracket Lightweighting" loading="lazy"></div><span class="tag">CAD · FEA</span><h3>Motor Bracket Lightweighting</h3><p>Riprogettazione guidata da FEA: −25% di massa, 2,2× più rigido, fattore di sicurezza 2,55.</p></a>
         <a class="project" data-cat="cad" href="projects/steering-drawings.html"><div class="media"><img src="../assets/proyectos/steering-drawings.webp" alt="Steering Wheel Drawing Package" loading="lazy"></div><span class="tag">CAD · Disegni</span><h3>Steering Wheel Drawing Package</h3><p>Set completo di disegni tecnici dell'assieme SW-01.</p></a>
-        <a class="project" data-cat="data" href="projects/nova-commerce.html"><div class="media"><img src="../assets/proyectos/nova-commerce.webp" alt="Nova Commerce Dashboard" loading="lazy"></div><span class="tag">Dati · Power BI</span><h3>Nova Commerce Dashboard</h3><p>Dashboard vendite con modello dati pulito, misure DAX e KPI chiari.</p></a>
-        <a class="project" data-cat="data" href="projects/airtable-crm.html"><div class="media"><img src="../assets/proyectos/airtable-crm.webp" alt="Agency CRM &amp; Project Tracker" loading="lazy"></div><span class="tag">Dati · Airtable</span><h3>Agency CRM &amp; Project Tracker</h3><p>Tabelle collegate, pipeline Kanban, viste di consegna e fatturazione.</p></a>
         <a class="project more" data-cat="cad" href="projects/wheel-brake.html"><div class="media"><img src="../assets/rueda.webp?v=2" alt="Wheel &amp; Brake Assembly" loading="lazy" style="object-fit:contain;background:#121419;padding:12px"></div><span class="tag">CAD · Rendering</span><h3>Wheel &amp; Brake Assembly</h3><p>Cerchio, disco carbo-ceramico e pinza modellati e renderizzati in Fusion. È quella che gira qui sopra.</p></a>
         <a class="project more" data-cat="cad sim" href="projects/front-wing.html"><div class="media"><img src="../assets/proyectos/front-wing.webp?v=2" alt="Front Wing Concept" loading="lazy"></div><span class="tag">CAD · CFD</span><h3>Front Wing Concept</h3><p>Ala anteriore motorsport AF01, modellata in FreeCAD e studiata in OpenFOAM.</p></a>
-        <a class="project more" data-cat="cad" href="projects/enclosure.html"><div class="media"><img src="../assets/proyectos/enclosure.webp" alt="Printable Enclosure" loading="lazy"></div><span class="tag">CAD · Stampa 3D</span><h3>Printable Enclosure</h3><p>Controlli STL e accoppiamento per un involucro FDM in due parti.</p></a>
+        <a class="project more" data-cat="cad" href="projects/enclosure.html"><div class="media"><img src="../assets/proyectos/enclosure.webp" alt="Printable Enclosure" loading="lazy"></div><span class="tag">CAD · Prototipazione</span><h3>Printable Enclosure</h3><p>Controlli STL e accoppiamento per un involucro FDM in due parti.</p></a>
         <a class="project more" data-cat="cad" href="projects/flange.html"><div class="media"><img src="../assets/proyectos/flange.webp" alt="Flange Drawing Package" loading="lazy"></div><span class="tag">CAD · Disegni</span><h3>Flange Drawing Package</h3><p>Disegno FreeCAD TechDraw, file STEP e dati dimensionali per una flangia tonda.</p></a>
         <a class="project more" data-cat="cad" href="projects/nightlight.html"><div class="media"><img src="../assets/proyectos/nightlight.webp" alt="Night Light Housing" loading="lazy"></div><span class="tag">CAD · Stampaggio a iniezione</span><h3>Night Light Housing</h3><p>Involucro a spina con 3 parti stampate e pin in ottone, progettato e renderizzato in Fusion.</p></a>
-        <a class="project more" data-cat="cad" href="projects/snapfit.html"><div class="media"><img src="../assets/proyectos/snapfit/render.webp" alt="PCB Enclosure with Snap-Fits" loading="lazy"></div><span class="tag">CAD · Stampa 3D</span><h3>PCB Enclosure with Snap-Fits</h3><p>Coperchio senza viti con 4 snap-fit a sbalzo attorno a un PCB.</p></a>
-        <a class="project more" data-cat="cad" href="projects/heatset.html"><div class="media"><img src="../assets/proyectos/heatset.webp" alt="Heat-Set Insert Redesign" loading="lazy"></div><span class="tag">CAD · Stampa 3D</span><h3>Heat-Set Insert Redesign</h3><p>Staffa riprogettata: da viti filettate nella plastica a inserti in ottone a caldo.</p></a>
+        <a class="project more" data-cat="cad" href="projects/snapfit.html"><div class="media"><img src="../assets/proyectos/snapfit/render.webp" alt="PCB Enclosure with Snap-Fits" loading="lazy"></div><span class="tag">CAD · Prototipazione</span><h3>PCB Enclosure with Snap-Fits</h3><p>Coperchio senza viti con 4 snap-fit a sbalzo attorno a un PCB.</p></a>
+        <a class="project more" data-cat="cad" href="projects/heatset.html"><div class="media"><img src="../assets/proyectos/heatset.webp" alt="Heat-Set Insert Redesign" loading="lazy"></div><span class="tag">CAD · Prototipazione</span><h3>Heat-Set Insert Redesign</h3><p>Staffa riprogettata: da viti filettate nella plastica a inserti in ottone a caldo.</p></a>
         <a class="project more" data-cat="cad" href="projects/patent.html"><div class="media"><img src="../assets/proyectos/patent.webp" alt="USPTO Design Patent Drawings" loading="lazy"></div><span class="tag">CAD · Disegni</span><h3>USPTO Design Patent Drawings</h3><p>Modello FreeCAD trasformato in disegni al tratto in stile brevetto.</p></a>
         <a class="project more" data-cat="cad" href="projects/scan-step.html"><div class="media"><img src="../assets/proyectos/scan-step.webp" alt="Scan to Parametric STEP" loading="lazy"></div><span class="tag">CAD · Reverse engineering</span><h3>Scan to Parametric STEP</h3><p>Scansione rumorosa da 28,6k punti ricostruita come solido STEP parametrico pulito.</p></a>
         <a class="project more" data-cat="cad" href="projects/sheetmetal.html"><div class="media"><img src="../assets/proyectos/sheetmetal.webp" alt="Sheet Metal Cover + DXF" loading="lazy"></div><span class="tag">CAD · Lamiera</span><h3>Sheet Metal Cover + DXF</h3><p>Coperchio in Al 5052 da 1,5 mm con sviluppo DXF e linee di piega.</p></a>
-        <a class="project more" data-cat="sim" href="projects/diffuser.html"><div class="media"><img src="../assets/proyectos/diffuser.webp?v=2" alt="Diffuser Flow Study" loading="lazy"></div><span class="tag">Simulazione · CFD</span><h3>Diffuser Flow Study</h3><p>Studio di flusso turbolento e di mesh in un diffusore con OpenFOAM.</p></a>
-        <a class="project more" data-cat="sim" href="projects/naca4415.html"><div class="media"><img src="../assets/proyectos/naca4415.webp?v=2" alt="NACA 4415 Airfoil" loading="lazy"></div><span class="tag">Simulazione · CFD</span><h3>NACA 4415 Airfoil</h3><p>Analisi CFD 2D di un profilo alare in OpenFOAM, post-processata in Python.</p></a>
-        <a class="project more" data-cat="sim" href="projects/combined-cycle.html"><div class="media"><img src="../assets/proyectos/combined-cycle.webp?v=3" alt="Combined Cycle Model" loading="lazy"></div><span class="tag">Simulazione · Excel</span><h3>Combined Cycle Model</h3><p>Ciclo combinato con HRSG a doppia pressione modellato in Excel con formule dinamiche.</p></a>
-        <a class="project more" data-cat="data" href="projects/pharmacy.html"><div class="media"><img src="../assets/proyectos/pharmacy.webp" alt="Pharmacy Inventory &amp; POS" loading="lazy"></div><span class="tag">Dati · Web app</span><h3>Pharmacy Inventory &amp; POS</h3><p>Inventario, scadenze (FEFO), ordini e vendite in un'unica web app.</p></a>
-        <a class="project more" data-cat="data" href="projects/notion-finance.html"><div class="media"><img src="../assets/proyectos/notion-finance.webp" alt="Personal Finance Dashboard" loading="lazy"></div><span class="tag">Dati · Notion</span><h3>Personal Finance Dashboard</h3><p>Database Notion che trasformano le transazioni in viste utili.</p></a>
-        <a class="project more" data-cat="data" href="projects/notion-agency.html"><div class="media"><img src="../assets/proyectos/notion-agency.webp" alt="Agency Operating System" loading="lazy"></div><span class="tag">Dati · Notion</span><h3>Agency Operating System</h3><p>Clienti, progetti, attività, riunioni e procedure in un unico spazio Notion.</p></a>
       </div>
       <button class="load" type="button">Mostra altri progetti</button>
     </div>
@@ -377,12 +343,12 @@ section:not(.contact) .btn.ghost::after{content:" →"}
             <div>
         <p class="eyebrow">Chi c'è dietro</p>
         <h2>Alonso Cortés — fondatore e ingegnere principale.</h2>
-        <p class="lead">Ingegnere automotive e studente magistrale al Politecnico di Milano. Ho modellato parti in CATIA per la documentazione di Volkswagen de México in Cortina Design Engineering e ora aiuto startup e piccoli team con lavori CAD e di dati mentre studio a Milano.</p>
+        <p class="lead">Ingegnere automotive e studente magistrale al Politecnico di Milano. Ho modellato parti in CATIA per la documentazione di Volkswagen de México in Cortina Design Engineering e ora aiuto startup e piccoli team con progettazione CAD e disegni tecnici mentre studio a Milano.</p>
         <a class="li-btn" href="https://www.linkedin.com/in/alonso-cortes-eng" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.6c0-1.34-.03-3.06-1.86-3.06-1.87 0-2.15 1.46-2.15 2.96V21H9z"/></svg><span>Vedi il mio profilo LinkedIn</span></a>
         <div class="facts">
           <div><h4>Formazione</h4><p>Laurea in Ingegneria Automotive, Ibero Puebla · Scambio, Leibniz Universität Hannover · Laurea magistrale in Ingegneria Meccanica, Politecnico di Milano</p></div>
           <div><h4>Esperienza</h4><p>Consulente specialista, Cortina Design Engineering (modelli CATIA per VW de México)</p></div>
-          <div><h4>Software</h4><p>Fusion · FreeCAD · CATIA · Siemens NX · Power BI · Airtable · Notion · Excel</p></div>
+          <div><h4>Software</h4><p>Fusion · FreeCAD · CATIA · Siemens NX</p></div>
           <div><h4>Lingue</h4><p>Spagnolo (madrelingua) · Inglese (fluente) · Italiano (conversazionale) · Tedesco (base)</p></div>
         </div>
       </div>
@@ -410,7 +376,7 @@ section:not(.contact) .btn.ghost::after{content:" →"}
       <div class="copy">
         <p class="eyebrow">Contatti</p>
         <h2>Parliamo del tuo progetto.</h2>
-        <p class="lead">Inviami il tuo schizzo, file o dati e la scadenza. Di solito rispondo entro 24 ore con un preventivo fisso.</p>
+        <p class="lead">Inviami il tuo schizzo, file e la scadenza. Di solito rispondo entro 24 ore con un preventivo fisso.</p>
         <div class="acts">
           <a class="act solid" data-start href="mailto:hello@corso4.me?subject=Richiesta%20progetto"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M4 12h15M13 6l6 6-6 6"/></svg>Avvia un progetto</a>
           <a class="act mid" href="https://wa.me/393286220991?text=Ciao%20Alonso%2C%20vorrei%20parlare%20di%20un%20progetto." target="_blank" rel="noopener"><svg viewBox="0 0 32 32" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2.1 7L3 29l6.4-2a13.2 13.2 0 0 0 6.6 1.8c7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.7l-.4-.2-3.8 1.2 1.2-3.7-.3-.4a10.4 10.4 0 0 1-1.7-5.8C5.1 9.9 10 5.2 16 5.2s10.9 4.7 10.9 10.6S22 26.4 16 26.4zm6-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.9 8.9 0 0 1-4.4-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 2.2.9 3 1 4.1.8.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.3.2-1.5-.1-.1-.3-.2-.6-.3z"/></svg>WhatsApp<small>+39 328 622 0991</small></a>
@@ -418,7 +384,7 @@ section:not(.contact) .btn.ghost::after{content:" →"}
         </div>
         <p class="endalt">Preferisci l’e-mail? <a href="mailto:hello@corso4.me">hello@corso4.me</a></p>
       </div>
-      <div class="tagline"><div class="tagwrap"><p>Progetto.<br>Simulazione.<br>Consegna.</p><span>Alonso Cortés · Fondatore, Corso4 · Milano</span></div></div>
+      <div class="tagline"><div class="tagwrap"><p>Progetto.<br>Disegni.<br>Consegna.</p><span>Alonso Cortés · Fondatore, Corso4 · Milano</span></div></div>
     </div>
   </section>
 
@@ -426,7 +392,7 @@ section:not(.contact) .btn.ghost::after{content:" →"}
 
 <footer class="foot2">
   <div class="wrap cols">
-    <div><h4>Servizi</h4><ul><li><a href="#work-cad">Progettazione CAD</a></li><li><a href="#work-sim">Simulazione</a></li><li><a href="#work-data">Dati</a></li></ul></div>
+    <div><h4>Servizi</h4><ul><li><a href="#work-cad">Progettazione CAD</a></li></ul></div>
     <div><h4>Corso4</h4><ul><li class="by">Fondata da Alonso Cortés</li><li><a href="#projects">Progetti</a></li><li><a href="#process">Metodo</a></li><li><a href="#about">Fondatore</a></li></ul></div>
     <div><h4>Lavora con me</h4><ul><li><a href="https://www.upwork.com/freelancers/~010f0c01f98a815b3c" target="_blank" rel="noopener">Upwork</a></li><li><a href="https://www.fiverr.com/s/lrvpKEb" target="_blank" rel="noopener">Fiverr</a></li><li><a href="mailto:hello@corso4.me">hello@corso4.me</a></li></ul></div>
     <div><h4>Note legali</h4><ul><li><a href="privacy.html">Informativa privacy</a></li></ul></div>
@@ -457,23 +423,6 @@ section:not(.contact) .btn.ghost::after{content:" →"}
     vel=Math.max(vel,1600);
   });
 })();
-</script>
-<script>
-(function(){
-  const p=document.getElementById('dataPanel');const sc=[...p.querySelectorAll('.screen')];let n=0;
-  p.addEventListener('click',e=>{
-    if(e.target.closest('.btn')) return;
-    e.preventDefault();n=(n+1)%sc.length;
-    sc.forEach((x,i)=>x.classList.toggle('back',i!==n));
-  });
-})();
-</script>
-<script>
-document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{
-  document.querySelectorAll('.filters button').forEach(x=>x.classList.toggle('on',x===b));
-  const f=b.dataset.f;
-  document.querySelectorAll('.project').forEach(p=>p.classList.toggle('hide',f!=='all'&&!p.dataset.cat.split(' ').includes(f)));
-}));
 </script>
 <script>(function(){var g=document.querySelector('.projects'),b=document.querySelector('.load');function open(){g.classList.add('open');b.hidden=true;}
 b.addEventListener('click',open);document.querySelectorAll('.filters button').forEach(function(x){x.addEventListener('click',function(){if(x.dataset.f!=='all')open();});});})();</script>
