@@ -186,8 +186,13 @@
 /* A: stats band */
 .stats{padding:72px 0;border-top:1px solid var(--line)}
 .stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.stat{display:flex;flex-direction:column;color:inherit;text-decoration:none;min-width:0}
 .stat b{display:block;font-family:Fraunces,Georgia,serif;font-weight:600;font-size:clamp(2.6rem,5vw,4rem);line-height:1;color:var(--blue);margin-bottom:12px;white-space:nowrap}
-.stat span{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.stat .stat-label{display:block;min-height:2.8em;font-size:.75rem;flex:1;line-height:1.4;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.stat .stat-link{display:inline-block;align-self:flex-start;margin-top:8px;padding-bottom:3px;border-bottom:1px solid #aeb9d5;font-size:.8rem;line-height:1.4;letter-spacing:.02em;color:var(--blue);font-weight:600}
+.stat:hover .stat-link,.stat:focus-visible .stat-link{border-color:var(--blue)}
+.stat:focus-visible{outline:2px solid var(--blue);outline-offset:6px;border-radius:2px}
+@media(max-width:760px){.stat .stat-label{min-height:3.9em;font-size:.68rem;letter-spacing:.09em}.stat b{font-size:clamp(2.15rem,8vw,3rem)}.stat .stat-link{font-size:.77rem}}
 @media(max-width:760px){.stats{padding:56px 0}.stats .wrap{grid-template-columns:1fr 1fr;row-gap:40px}}
 /* B: editorial project cards */
 .projects{grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 32px}
@@ -292,10 +297,10 @@ header .nav,.hx-in,.hx-strip .in{max-width:none;padding-left:max(24px,5vw);paddi
 
   <!-- 1b. STATS -->
   <section class="stats" aria-label="Key figures"><div class="wrap">
-    <div class="stat"><b>17</b><span>Published case studies</span></div>
-    <div class="stat"><b>−81%</b><span>Mass · GE bracket redesign</span></div>
-    <div class="stat"><b>24 h</b><span>Fixed quote turnaround</span></div>
-    <div class="stat"><b>3</b><span>Languages · EN · ES · IT</span></div>
+    <a class="stat" href="#projects"><b>17</b><span class="stat-label">Published engineering case studies</span><span class="stat-link">Explore our work <span aria-hidden="true">→</span></span></a>
+    <a class="stat" href="projects/ge-bracket.html"><b>−81%</b><span class="stat-label">Mass reduction in a structural component</span><span class="stat-link">View the redesign <span aria-hidden="true">→</span></span></a>
+    <a class="stat" href="projects/watch-case.html"><b>125</b><span class="stat-label">Assembly positions checked in CAD</span><span class="stat-link">View the watch case <span aria-hidden="true">→</span></span></a>
+    <a class="stat" href="#services"><b>Fixed</b><span class="stat-label">Project-based pricing</span><span class="stat-link">How we work <span aria-hidden="true">→</span></span></a>
   </div></section>
 
   <!-- 2. SERVICES -->
