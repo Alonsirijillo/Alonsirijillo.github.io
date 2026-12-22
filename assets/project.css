@@ -1,3 +1,4 @@
+@import url("language-switch.css");
 :root{--blue:#1f3a8a;--blue-soft:#e8edf8;--ink:#14171f;--muted:#5b6170;--line:#e3e5ea;--bg:#fff;--bg-alt:#f6f7f9;--max:1120px}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
