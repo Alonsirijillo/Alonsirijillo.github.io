@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Axial BLDC Fan 120 mm — Corso4</title>
-<meta name="description" content="Ventilador axial de 120 × 25 mm con rotor de siete álabes, revisado por la holgura del cubo y documentado con planos en FreeCAD.">
+<meta name="description" content="Ventilador axial de 120 mm rediseñado con CFD: una guía de álabes fijos detrás del rotor reduce el giro residual a la mitad y recupera presión estática.">
 <meta property="og:title" content="Axial BLDC Fan 120 mm — Corso4">
-<meta property="og:description" content="Ventilador axial de 120 × 25 mm con rotor de siete álabes, revisado por la holgura del cubo y documentado con planos en FreeCAD.">
+<meta property="og:description" content="Ventilador axial de 120 mm rediseñado con CFD: una guía de álabes fijos detrás del rotor reduce el giro residual a la mitad y recupera presión estática.">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="es_MX">
 <meta property="og:url" content="https://corso4.me/es/projects/axial-fan.html">
-<meta property="og:image" content="https://corso4.me/assets/proyectos/axial-fan/render.webp">
+<meta property="og:image" content="https://corso4.me/assets/proyectos/axial-fan/v6e.webp">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" hreflang="en" href="https://corso4.me/projects/axial-fan.html">
 <link rel="alternate" hreflang="es" href="https://corso4.me/es/projects/axial-fan.html">
@@ -34,35 +34,43 @@
 </div></header>
 <main>
   <section class="intro wrap">
-    <span class="tag">CAD &middot; Planos</span>
+    <span class="tag">CAD &middot; CFD</span>
     <h1>Axial BLDC Fan 120 mm</h1>
-    <p class="lead">Ventilador axial de 120 × 25 mm con rotor de siete álabes. La revisión V5 corrigió la holgura del cubo, y el juego de planos cubre el ensamble, el marco y el rotor.</p>
+    <p class="lead">Ventilador axial de 120 mm con rotor de siete álabes, rediseñado con CFD. Nueve álabes fijos detrás del rotor reducen el giro residual del aire a cerca de la mitad y convierten una parte en presión estática.</p>
     <p class="byline">Un proyecto de <a href="https://www.linkedin.com/in/alonso-cortes-eng" target="_blank" rel="noopener">Alonso Cortés</a>, fundador de Corso4</p>
-    <a class="dl" style="max-width:560px;margin-top:28px" href="../../assets/docs/axial-fan-drawing.pdf" target="_blank" rel="noopener"><span>↓</span><b>Descargar muestra del plano</b><em>PDF · 1 página · 95 KB</em></a>
+    <a class="dl" style="max-width:560px;margin-top:28px" href="../../assets/docs/axial-fan-drawing.pdf" target="_blank" rel="noopener"><span>↓</span><b>Descargar muestra del plano V5</b><em>PDF · 1 página · 95 KB</em></a>
   </section>
-  <div class="wrap"><figure class="hero-img"><img src="../../assets/proyectos/axial-fan/render.webp" alt="Render en Fusion del ventilador axial V5: rotor de siete álabes dentro del marco de 120 mm"></figure></div>
-  <div class="wrap"><div class="stats"><div><strong>120 × 25</strong><span>mm de marco</span></div><div><strong>0,8 mm</strong><span>holgura axial del cubo (V5)</span></div><div><strong>1,55 mm</strong><span>holgura radial en la punta</span></div></div></div>
+  <div class="wrap"><figure class="hero-img"><img src="../../assets/proyectos/axial-fan/v6e.webp" alt="Render en corte del ventilador V6E: rotor de siete álabes en gris y guía de álabes fijos en azul" width="1440" height="900"></figure></div>
+  <div class="wrap"><div class="stats"><div><strong>5,4 → 2,6</strong><span>m/s de giro medio, 100 mm después del rotor</span></div><div><strong>≈ 67 Pa</strong><span>de aumento de presión estática en CFD, objetivo 60 Pa</span></div><div><strong>+27 mm</strong><span>de fondo extra por la guía</span></div></div></div>
   <section class="wrap body">
     <aside class="facts">
       <div><h4>Categoría</h4><p>Diseño mecánico de producto</p></div>
-      <div><h4>Herramientas</h4><p>Autodesk Fusion, FreeCAD TechDraw (planos)</p></div>
-      <div><h4>Alcance</h4><p>Diseño del rotor y del marco, revisión de holguras y juego de planos</p></div>
+      <div><h4>Herramientas</h4><p>Autodesk Fusion, FreeCAD, OpenFOAM 11</p></div>
+      <div><h4>Alcance</h4><p>Diseño del rotor, del marco y de la guía, revisión de holguras, comparación CFD y juego de planos</p></div>
     </aside>
     <div class="text">
       <h2>El diseño</h2>
       <p>El rotor tiene siete álabes de vórtice libre sobre un cubo de Ø50 mm, dimensionados para 4000 rpm, 2,5 m³/min y 60 Pa. Gira dentro de un marco de 120 × 25 mm con un venturi de Ø117,2 mm y un soporte de motor de cuatro brazos.</p>
-      <h2>La revisión</h2>
+      <h2>V5: holgura del cubo</h2>
       <p>Una revisión de la V4 encontró que el fondo del cubo del rotor tocaba el soporte del motor, sin holgura axial. La V5 recorta 0,8 mm del fondo del cubo. El análisis de interferencias de Fusion, con caras coincidentes incluidas, no encontró contactos.</p>
-      <h2>Los planos</h2>
+      <h2>V6: un rotor nuevo</h2>
+      <p>En CFD, el rotor V5 no llegó al objetivo de 60 Pa a 2,5 m³/min. Los álabes se rediseñaron en varias versiones V6, con el mismo marco y las mismas holguras. El rotor V6C mejoró, pero el aire seguía saliendo con giro.</p>
+      <h2>La guía de álabes</h2>
+      <p>La V6E conserva el rotor V6C y agrega nueve álabes fijos detrás. A 4000 rpm y 151 m³/h, el giro medio 100 mm después del rotor baja de 5,4 a 2,6 m/s. El aumento de presión estática pasa de unos 56 a 67 Pa, con promedio por área entre secciones del ducto situadas 100 mm antes y 150 mm después.</p>
+      <p>El aumento de presión total casi no cambia, porque los álabes no agregan energía: convierten parte del giro en presión estática. La potencia estimada en el eje es parecida, 6,6 W sin la guía y 6,7 W con ella.</p>
+      <h2>Los planos de la V5</h2>
       <p>Tres hojas A3 hechas en FreeCAD: el ensamble con lista de piezas y corte A-A, el marco con su soporte de motor y el rotor con la tabla de diseño de los álabes. Los materiales de las hojas son propuestos.</p>
       <h2>Lo que falta probar</h2>
-      <p>Son revisiones en CAD. El flujo de aire no se ha simulado ni medido, y la unión con el motor (agujero del eje y tubo del rodamiento) depende del motor que se elija.</p>
+      <p>Los resultados de CFD son preliminares: RANS estacionario con marco de referencia giratorio (MRF), todavía sin estudio de sensibilidad de malla y con valores de presión que aún variaban unos pocos Pa entre iteraciones. No hay ensayo físico. Falta diseñar la fijación de la guía, y la unión con el motor (agujero del eje y tubo del rodamiento) depende del motor que se elija.</p>
     </div>
   </section>
+  <section class="wrap vid" style="margin-bottom:64px"><h2>Por dónde va el aire</h2><p>El mismo rotor, sin guía y con guía. Las partículas siguen el campo del CFD estacionario, unas 100 veces más lento que en la realidad, y el color indica la velocidad del aire.</p><video src="../../assets/video/f07-airflow.mp4" poster="../../assets/video/f07-airflow.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Animación del flujo de aire simulado a través del ventilador, sin guía arriba y con guía abajo" style="max-width:540px"></video></section>
   <section class="wrap shots">
     <h2>Dentro del proyecto</h2>
-    <p style="margin:0 0 20px;color:#5b6475;max-width:760px">La imagen principal es un render en Fusion del modelo V5. Abajo: la muestra del plano y una vista CAD del rotor.</p>
+    <p style="margin:0 0 20px;color:#5b6475;max-width:760px">La imagen principal es un corte de la geometría V6E usada en la simulación. Abajo: el campo de presión de las dos versiones, el render de la V5, la muestra de su plano y su rotor.</p>
     <div class="gallery">
+      <figure><a href="../../assets/proyectos/axial-fan/pressure.webp" target="_blank" rel="noopener"><img src="../../assets/proyectos/axial-fan/pressure.webp" alt="Presión estática en un corte axial del CFD, sin y con guía de álabes" loading="lazy"></a></figure>
+      <figure><a href="../../assets/proyectos/axial-fan/render.webp" target="_blank" rel="noopener"><img src="../../assets/proyectos/axial-fan/render.webp" alt="Render en Fusion del ventilador V5 en su marco de 120 mm" loading="lazy"></a></figure>
       <figure><a href="../../assets/proyectos/axial-fan/drawing.webp" target="_blank" rel="noopener"><img src="../../assets/proyectos/axial-fan/drawing.webp" alt="Muestra del plano: corte A-A y vista isométrica del ventilador axial V5" loading="lazy"></a></figure>
       <figure><a href="../../assets/proyectos/axial-fan/rotor.webp" target="_blank" rel="noopener"><img src="../../assets/proyectos/axial-fan/rotor.webp" alt="Vista CAD en Fusion del rotor de siete álabes" loading="lazy"></a></figure>
     </div>
