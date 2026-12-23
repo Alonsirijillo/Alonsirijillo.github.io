@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Axial BLDC Fan 120 mm — Corso4</title>
-<meta name="description" content="Ventola assiale da 120 mm riprogettata con la CFD: pale fisse dietro il rotore dimezzano la rotazione residua e recuperano pressione statica.">
+<meta name="description" content="Ventola assiale da 120 mm riprogettata con la CFD: un nuovo rotore e pale fisse portano la pressione statica da −50 a +67 Pa a parità di velocità e portata.">
 <meta property="og:title" content="Axial BLDC Fan 120 mm — Corso4">
-<meta property="og:description" content="Ventola assiale da 120 mm riprogettata con la CFD: pale fisse dietro il rotore dimezzano la rotazione residua e recuperano pressione statica.">
+<meta property="og:description" content="Ventola assiale da 120 mm riprogettata con la CFD: un nuovo rotore e pale fisse portano la pressione statica da −50 a +67 Pa a parità di velocità e portata.">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="it_IT">
 <meta property="og:url" content="https://corso4.me/it/projects/axial-fan.html">
@@ -36,12 +36,12 @@
   <section class="intro wrap">
     <span class="tag">CAD &middot; CFD</span>
     <h1>Axial BLDC Fan 120 mm</h1>
-    <p class="lead">Ventola assiale da 120 mm con rotore a sette pale, riprogettata con la CFD. Nove pale fisse dietro il rotore riducono di circa metà la rotazione residua dell'aria e ne convertono una parte in pressione statica.</p>
+    <p class="lead">Ventola assiale da 120 mm con rotore a sette pale, riprogettata con la CFD. A parità di velocità e portata, il rotore V5 perdeva 50 Pa di pressione statica. Il nuovo rotore con nove pale fisse a valle ne guadagna circa 67.</p>
     <p class="byline">Un progetto di <a href="https://www.linkedin.com/in/alonso-cortes-eng" target="_blank" rel="noopener">Alonso Cortés</a>, fondatore di Corso4</p>
     <a class="dl" style="max-width:560px;margin-top:28px" href="../../assets/docs/axial-fan-drawing.pdf" target="_blank" rel="noopener"><span>↓</span><b>Scarica un estratto del disegno V5</b><em>PDF · 1 pagina · 95 KB</em></a>
   </section>
   <div class="wrap"><figure class="hero-img"><img src="../../assets/proyectos/axial-fan/v6e.webp" alt="Render in sezione della ventola V6E: rotore a sette pale in grigio e raddrizzatore a pale fisse in blu" width="1440" height="900"></figure></div>
-  <div class="wrap"><div class="stats"><div><strong>5,4 → 2,6</strong><span>m/s di rotazione media, 100 mm dopo il rotore</span></div><div><strong>≈ 67 Pa</strong><span>di aumento di pressione statica in CFD, obiettivo 60 Pa</span></div><div><strong>+27 mm</strong><span>di profondità in più per le pale fisse</span></div></div></div>
+  <div class="wrap"><div class="stats"><div><strong>−50 → +67</strong><span>Pa di pressione statica in CFD, da V5 a V6E. Obiettivo: +60 Pa</span></div><div><strong>5,4 → 2,6</strong><span>m/s di rotazione media 100 mm dopo il rotore, grazie alle pale fisse</span></div><div><strong>+27 mm</strong><span>di profondità in più per le pale fisse</span></div></div></div>
   <section class="wrap body">
     <aside class="facts">
       <div><h4>Categoria</h4><p>Progettazione meccanica di prodotto</p></div>
@@ -54,17 +54,18 @@
       <h2>V5: gioco del mozzo</h2>
       <p>Una verifica della V4 ha trovato il fondo del mozzo a contatto con il supporto motore, senza gioco assiale. La V5 toglie 0,8 mm dal fondo del mozzo. L'analisi delle interferenze in Fusion, comprese le facce coincidenti, non ha trovato contatti.</p>
       <h2>V6: un nuovo rotore</h2>
-      <p>In CFD il rotore V5 non raggiungeva l'obiettivo di 60 Pa a 2,5 m³/min. Le pale sono state riprogettate in più versioni V6, con lo stesso telaio e gli stessi giochi. Il rotore V6C è migliorato, ma l'aria usciva ancora in rotazione.</p>
+      <p>A 4000 giri/min e 151 m³/h (2,5 m³/min), la CFD mostrava un calo di pressione statica di circa 50 Pa attraverso la V5. A quella portata il rotore frenava l'aria invece di spingerla.</p>
+      <p>Le pale sono state riprogettate in più versioni V6, con lo stesso telaio e gli stessi giochi. Il rotore V6C ha raggiunto da solo circa +56 Pa, quindi la maggior parte del miglioramento viene dal rotore. L'aria usciva ancora in rotazione.</p>
       <h2>Le pale fisse</h2>
       <p>La V6E mantiene il rotore V6C e aggiunge nove pale fisse a valle. A 4000 giri/min e 151 m³/h, la rotazione media 100 mm dopo il rotore scende da 5,4 a 2,6 m/s. L'aumento di pressione statica passa da circa 56 a 67 Pa, mediato sull'area tra sezioni del condotto 100 mm a monte e 150 mm a valle.</p>
-      <p>L'aumento di pressione totale cambia pochissimo, perché le pale fisse non aggiungono energia: convertono parte della rotazione in pressione statica. La potenza stimata all'albero resta simile, 6,6 W senza pale fisse e 6,7 W con le pale fisse.</p>
+      <p>L'aumento di pressione totale cambia pochissimo, perché le pale fisse non aggiungono energia: convertono parte della rotazione in pressione statica. La potenza stimata all'albero resta simile, 6,6 W senza pale fisse e 6,7 W con le pale fisse. La V5 assorbiva circa 3,9 W a parità di velocità e portata.</p>
       <h2>I disegni della V5</h2>
       <p>Tre fogli A3 realizzati in FreeCAD: l'assieme con distinta e sezione A-A, il telaio con il supporto motore e il rotore con la tabella di progetto delle pale. I materiali indicati sono proposte.</p>
       <h2>Cosa resta da testare</h2>
       <p>I risultati CFD sono preliminari: RANS stazionario con sistema di riferimento rotante (MRF), ancora senza studio di sensibilità della mesh e con valori di pressione che variavano di qualche Pa tra le iterazioni. Non c'è una prova fisica. Il fissaggio delle pale fisse è da progettare, e l'interfaccia con il motore (foro dell'albero e tubo del cuscinetto) dipende dal motore scelto.</p>
     </div>
   </section>
-  <section class="wrap vid" style="margin-bottom:64px"><h2>Dove va l'aria</h2><p>Lo stesso rotore, senza e con le pale fisse. Le particelle seguono il campo CFD stazionario, circa 100 volte più lento della realtà, e il colore indica la velocità dell'aria.</p><video src="../../assets/video/f07-airflow.mp4" poster="../../assets/video/f07-airflow.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Animazione del flusso d'aria simulato attraverso la ventola, senza pale fisse in alto e con pale fisse in basso" style="max-width:540px"></video></section>
+  <section class="wrap vid" style="margin-bottom:64px"><h2>Dove va l'aria</h2><p>In alto la V5, in basso la V6E, a parità di velocità e portata. La portata è fissata nella simulazione, quindi entrambe muovono la stessa quantità d'aria. La differenza è nella pressione.</p><video src="../../assets/video/f07-v5-v6e.mp4" poster="../../assets/video/f07-v5-v6e.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Animazione del flusso d'aria simulato nella ventola V5 in alto e nella V6E in basso" style="max-width:540px"></video><p style="margin-top:44px">Lo stesso rotore, senza e con le pale fisse. In entrambi i video le particelle seguono il campo CFD stazionario, circa 100 volte più lento della realtà, e il colore indica la velocità dell'aria.</p><video src="../../assets/video/f07-airflow.mp4" poster="../../assets/video/f07-airflow.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Animazione del flusso d'aria simulato attraverso la ventola, senza pale fisse in alto e con pale fisse in basso" style="max-width:540px"></video></section>
   <section class="wrap shots">
     <h2>Dentro il progetto</h2>
     <p style="margin:0 0 20px;color:#5b6475;max-width:760px">L'immagine principale è una sezione della geometria V6E usata nella simulazione. Sotto: il campo di pressione delle due versioni, il render della V5, l'estratto del suo disegno e il suo rotore.</p>

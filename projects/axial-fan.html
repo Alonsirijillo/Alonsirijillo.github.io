@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Axial BLDC Fan 120 mm — Corso4</title>
-<meta name="description" content="A 120 mm axial fan redesigned with CFD: fixed guide vanes behind the rotor cut the leftover swirl by half and recover static pressure.">
+<meta name="description" content="A 120 mm axial fan redesigned with CFD: a new rotor and fixed guide vanes take static pressure from −50 to +67 Pa at the same speed and airflow.">
 <meta property="og:title" content="Axial BLDC Fan 120 mm — Corso4">
-<meta property="og:description" content="A 120 mm axial fan redesigned with CFD: fixed guide vanes behind the rotor cut the leftover swirl by half and recover static pressure.">
+<meta property="og:description" content="A 120 mm axial fan redesigned with CFD: a new rotor and fixed guide vanes take static pressure from −50 to +67 Pa at the same speed and airflow.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://corso4.me/projects/axial-fan.html">
 <meta property="og:image" content="https://corso4.me/assets/proyectos/axial-fan/v6e.webp">
@@ -35,12 +35,12 @@
   <section class="intro wrap">
     <span class="tag">CAD &middot; CFD</span>
     <h1>Axial BLDC Fan 120 mm</h1>
-    <p class="lead">A 120 mm axial fan with a seven-blade rotor, redesigned with CFD. Nine fixed vanes behind the rotor cut the leftover swirl by about half and turn part of it into static pressure.</p>
+    <p class="lead">A 120 mm axial fan with a seven-blade rotor, redesigned with CFD. At the same speed and airflow, the V5 rotor lost 50 Pa of static pressure. The new rotor with nine fixed guide vanes gains about 67 Pa.</p>
     <p class="byline">A project by <a href="https://www.linkedin.com/in/alonso-cortes-eng" target="_blank" rel="noopener">Alonso Cortés</a>, founder of Corso4</p>
     <a class="dl" style="max-width:560px;margin-top:28px" href="../assets/docs/axial-fan-drawing.pdf" target="_blank" rel="noopener"><span>↓</span><b>Download V5 drawing sample</b><em>PDF · 1 page · 95 KB</em></a>
   </section>
   <div class="wrap"><figure class="hero-img"><img src="../assets/proyectos/axial-fan/v6e.webp" alt="Cutaway render of the V6E fan: seven-blade rotor in grey and the fixed guide vanes in blue" width="1440" height="900"></figure></div>
-  <div class="wrap"><div class="stats"><div><strong>5.4 → 2.6</strong><span>m/s mean swirl, 100 mm past the rotor</span></div><div><strong>≈ 67 Pa</strong><span>static pressure rise in CFD, target 60 Pa</span></div><div><strong>+27 mm</strong><span>extra depth from the guide vanes</span></div></div></div>
+  <div class="wrap"><div class="stats"><div><strong>−50 → +67</strong><span>Pa of static pressure in CFD, V5 to V6E. Target: +60 Pa</span></div><div><strong>5.4 → 2.6</strong><span>m/s mean swirl 100 mm past the rotor, thanks to the guide vanes</span></div><div><strong>+27 mm</strong><span>extra depth from the guide vanes</span></div></div></div>
   <section class="wrap body">
     <aside class="facts">
       <div><h4>Category</h4><p>Mechanical product design</p></div>
@@ -53,17 +53,18 @@
       <h2>V5: hub clearance</h2>
       <p>A check of V4 found the bottom of the rotor hub touching the motor mount, with no axial clearance. V5 removes 0.8 mm from the hub bottom. The interference check in Fusion, including coincident faces, found no contact.</p>
       <h2>V6: a new rotor</h2>
-      <p>In CFD, the V5 rotor did not reach the 60 Pa target at 2.5 m³/min. The blades were redesigned over several V6 versions, keeping the same frame and clearances. The V6C rotor did better, but the air behind it was still spinning.</p>
+      <p>At 4000 rpm and 151 m³/h (2.5 m³/min), the CFD showed static pressure dropping about 50 Pa across V5. At that airflow the rotor was slowing the air down instead of pushing it.</p>
+      <p>The blades were redesigned over several V6 versions, keeping the same frame and clearances. The V6C rotor reached about +56 Pa by itself, so most of the improvement comes from the rotor. The air behind it was still spinning.</p>
       <h2>The guide vanes</h2>
       <p>V6E keeps the V6C rotor and adds nine fixed vanes behind it. At 4000 rpm and 151 m³/h, the mean swirl 100 mm past the rotor drops from 5.4 to 2.6 m/s. The static pressure rise goes from about 56 to 67 Pa, area-averaged between duct sections 100 mm upstream and 150 mm downstream.</p>
-      <p>The total pressure rise barely changes, because the vanes do not add energy: they turn part of the spin into static pressure. Estimated shaft power stays close, 6.6 W without the guide and 6.7 W with it.</p>
+      <p>The total pressure rise barely changes, because the vanes do not add energy: they turn part of the spin into static pressure. Estimated shaft power stays close, 6.6 W without the guide and 6.7 W with it. V5 took about 3.9 W at the same speed and airflow.</p>
       <h2>The V5 drawings</h2>
       <p>Three A3 sheets made in FreeCAD: the assembly with a parts list and section A-A, the frame with its motor mount, and the rotor with the blade design table. Materials on the sheets are proposals.</p>
       <h2>What still needs testing</h2>
       <p>The CFD results are preliminary: steady-state RANS with a rotating reference frame (MRF), no mesh sensitivity study yet, and pressure values that still drifted by a few Pa between iterations. There is no physical test. The guide mounting is not designed, and the motor interface (shaft bore and bearing tube) depends on the motor chosen.</p>
     </div>
   </section>
-  <section class="wrap vid" style="margin-bottom:64px"><h2>Where the air goes</h2><p>Same rotor, without and with the guide vanes. The particles follow the steady-state CFD field, about 100 times slower than real speed, and the colour shows air speed.</p><video src="../assets/video/f07-airflow.mp4" poster="../assets/video/f07-airflow.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Animation of the simulated airflow through the fan, without guide vanes above and with guide vanes below" style="max-width:540px"></video></section>
+  <section class="wrap vid" style="margin-bottom:64px"><h2>Where the air goes</h2><p>V5 above, V6E below, at the same speed and airflow. The airflow is fixed in the simulation, so both move the same amount of air. The difference is in the pressure.</p><video src="../assets/video/f07-v5-v6e.mp4" poster="../assets/video/f07-v5-v6e.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Animation of the simulated airflow through the V5 fan above and the V6E fan below" style="max-width:540px"></video><p style="margin-top:44px">Same rotor, without and with the guide vanes. In both videos the particles follow the steady-state CFD field, about 100 times slower than real speed, and the colour shows air speed.</p><video src="../assets/video/f07-airflow.mp4" poster="../assets/video/f07-airflow.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Animation of the simulated airflow through the fan, without guide vanes above and with guide vanes below" style="max-width:540px"></video></section>
   <section class="wrap shots">
     <h2>Inside the project</h2>
     <p style="margin:0 0 20px;color:#5b6475;max-width:760px">The main image is a cutaway of the V6E geometry used in the simulation. Below: the pressure field of both versions, the V5 render, its drawing sample and its rotor.</p>
